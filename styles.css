@@ -3582,3 +3582,6 @@ body {
   #projects .note-pencil {transition:translate .3s ease}
   #projects .editable-project:hover .note-pencil {translate:6px -5px}
 }
+
+/* Keep the exported sample illustrations out of view during startup. */
+.has-project-data #projects .framer-g1a5x4 > :not(.editable-project) { visibility:hidden; }

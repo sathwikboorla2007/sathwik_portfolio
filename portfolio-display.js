@@ -5,7 +5,14 @@
   document.title = data.name + " — Computer Science Student";
   const root = document.getElementById("main");
   const listSelector = "#projects .framer-g1a5x4";
-  const templates = Array.from(root.querySelector(listSelector).children, el => el.cloneNode(true));
+  // Identify the layouts by their artwork, never by a card's position.
+  const layouts = {};
+  for (const card of root.querySelector(listSelector).children) {
+    const type = card.querySelector('[data-framer-name="Move"]') ? "game"
+      : card.querySelector('[data-framer-name="Demand"]') ? "chart" : "plain";
+    layouts[type] = card.cloneNode(true);
+  }
+  root.classList.add("has-project-data");
   const layer = name => '[data-framer-name="' + name + '"]';
   const words = (el, value) => {
     if (el && el.textContent.trim().replace(/\s+/g, " ") !== value) el.textContent = value;
@@ -67,7 +74,7 @@
   }
   function project(item) {
     const kind = previewType(item);
-    const card = templates[kind === "chart" ? 0 : kind === "game" ? 2 : 1].cloneNode(true);
+    const card = (layouts[kind] || layouts.plain).cloneNode(true);
     // Framer preserves spaces, including indentation from the HTML formatter.
     card.querySelectorAll("p, h3").forEach(el => {
       el.textContent = el.textContent.trim().replace(/\s+/g, " ");
@@ -193,7 +200,12 @@
     });
     set(".framer-10m3sje p", String(data.projects.length));
     const list = root.querySelector(listSelector);
-    if (list && (!list.hasAttribute("data-edited") || list.querySelector(":scope > :not(.editable-project)"))) {
+    if (list && (list.children.length !== data.projects.length || data.projects.some((item, i) => {
+      const card = list.children[i];
+      const kind = previewType(item);
+      return card.dataset.preview !== kind || card.querySelector("h3")?.textContent.trim() !== item.title ||
+        (kind === "notes" && !card.querySelector(".note-pencil"));
+    }))) {
       list.dataset.edited = "true";
       list.replaceChildren(...data.projects.map(project));
     }
@@ -208,6 +220,6 @@
     refresh();
     watch.observe(root, {childList:true, subtree:true, characterData:true});
   }
-  if (document.readyState === "complete") start();
-  else window.addEventListener("load", start, {once:true});
+  if (document.readyState !== "loading") start();
+  else document.addEventListener("DOMContentLoaded", start, {once:true});
 })();
