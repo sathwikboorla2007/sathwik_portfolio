@@ -3557,3 +3557,28 @@ body {
   text-wrap: balance;
 }
 #contact .footer-quote::before { content: "// "; color: #78dbbc; }
+
+/* 05 Project previews. Choose an illustration or screenshot in EDIT-ME.js. */
+#projects .editable-project [data-framer-name="Illustration"] {overflow:hidden}
+#main #projects [data-preview="notes"] {border-top-color:#78dbbc}
+#projects .project-art {
+  position:relative;display:grid;justify-items:center;gap:10px;
+  width:100%;padding:0 15px;color:#91e1c6;
+}
+#projects .project-art strong {
+  font:700 11px/1.4 Inter,sans-serif;letter-spacing:.14em;
+  text-transform:uppercase;text-align:center;overflow-wrap:anywhere;
+}
+#projects [data-preview="custom"] [data-framer-name="Illustration"] {
+  background-color:hsl(var(--project-hue) 32% 13%);
+}
+#projects [data-preview="custom"] .project-art {color:hsl(var(--project-hue) 75% 81%)}
+#projects .project-art span {
+  min-width:76px;padding:12px;border:1px solid currentColor;border-radius:18px;
+  font:600 36px/1.4 Consolas,monospace;text-align:center;
+}
+#projects [data-framer-name="Illustration"].photo-ready::before {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  #projects .note-pencil {transition:translate .3s ease}
+  #projects .editable-project:hover .note-pencil {translate:6px -5px}
+}

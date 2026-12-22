@@ -19,8 +19,55 @@
     img.src = src;
     parent.append(img);
   }
+  // A screenshot takes priority. Keep the illustration underneath if the file is missing.
+  function previewType(item) {
+    const choice = (item.illustration || "auto").trim().toLowerCase();
+    if (["chart", "game", "receipt", "notes", "custom"].includes(choice)) return choice;
+    const title = item.title.toLowerCase();
+    if (/\b(notes?|notepad|notebook|journal|memo|todo|tasks?)\b/.test(title)) return "notes";
+    if (/\b(forecast\w*|analytics|prediction|stockout)\b/.test(title)) return "chart";
+    if (/\b(budget|expenses?|receipt|spending)\b/.test(title)) return "receipt";
+    if (/\brock paper scissors\b/.test(title)) return "game";
+    return "custom";
+  }
+  function drawPreview(card, item, kind) {
+    const panel = card.querySelector(layer("Illustration"));
+    card.dataset.preview = kind;
+    if (kind === "notes" || kind === "custom") {
+      const graphic = document.createElement("div");
+      graphic.className = "project-art";
+      graphic.setAttribute("aria-hidden", "true");
+      if (kind === "notes") {
+        graphic.innerHTML = `<svg width="156" height="102" viewBox="0 0 156 102" fill="none">
+          <rect x="20" y="19" width="83" height="72" rx="9" fill="#438b79" transform="rotate(-12 61 55)"/>
+          <rect x="38" y="12" width="86" height="82" rx="9" fill="#b2efda"/>
+          <path d="M38 31h86" stroke="#68bca4" stroke-width="2"/>
+          <path d="M55 7v11m17-11v11M89 7v11m17-11v11" stroke="#346b60" stroke-width="6" stroke-linecap="round"/>
+          <path d="M53 45h36M53 57h51M53 69h28M53 81h38" stroke="#357364" stroke-width="4" stroke-linecap="round"/>
+          <g class="note-pencil" transform="rotate(39 119 58)">
+            <rect x="112" y="20" width="14" height="65" rx="4" fill="#ffc36c"/>
+            <path d="M112 30h14v5h-14z" fill="#fff2cf"/>
+            <path d="M112 83h14l-7 13z" fill="#ffefd1"/>
+            <path d="M116 91h6l-3 5z" fill="#244339"/>
+          </g>
+        </svg>`;
+      } else {
+        const icon = document.createElement("span");
+        icon.textContent = item.icon || item.title.trim().split(/\s+/).slice(0, 2).map(word => word[0]).join("").toUpperCase();
+        graphic.append(icon);
+        const hash = Array.from(item.title).reduce((n,c) => (n*31+c.codePointAt(0))%360, 0);
+        panel.style.setProperty("--project-hue", String(hash));
+      }
+      const label = document.createElement("strong");
+      label.textContent = item.caption || (kind === "notes" ? "Quick notes" : item.title);
+      graphic.append(label);
+      panel.replaceChildren(graphic);
+    }
+    picture(panel, item.image, item.title);
+  }
   function project(item) {
-    const card = (templates[["chart","receipt","game"].indexOf(item.illustration)] || templates[0]).cloneNode(true);
+    const kind = previewType(item);
+    const card = templates[kind === "chart" ? 0 : kind === "game" ? 2 : 1].cloneNode(true);
     // Framer preserves spaces, including indentation from the HTML formatter.
     card.querySelectorAll("p, h3").forEach(el => {
       el.textContent = el.textContent.trim().replace(/\s+/g, " ");
@@ -44,7 +91,7 @@
       demo.target = "_blank";
       words(demo.querySelector("p"), "Live demo ↗");
     }
-    picture(card.querySelector(layer("Illustration")), item.image, item.title);
+    drawPreview(card, item, kind);
     return card;
   }
   // Each category keeps the original Framer pill design, even after resizing.

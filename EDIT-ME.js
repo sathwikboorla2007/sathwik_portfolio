@@ -53,8 +53,14 @@ window.portfolio = {
   // To remove one, delete that whole block. The About count updates automatically.
   // github: paste a repository URL, or leave empty to use your GitHub profile.
   // demo: paste a live URL, or leave empty for the Request demo button.
-  // image: put a screenshot beside index.html and enter its filename here.
-  // Without an image, use "chart", "receipt" or "game" for the illustration.
+  // PROJECT PREVIEWS: choose one option per project.
+  // 1. Screenshot: put the file in assets and set image: "assets/my-app.png".
+  //    This wins over the illustration. Use a wide screenshot for the best fit.
+  // 2. Preset: leave image empty and set illustration to "notes", "game", "chart" or "receipt".
+  // 3. Automatic: use illustration: "auto" to match keywords in your title.
+  //    Unmatched titles get a coloured tile with the project's initials.
+  // 4. Personalised tile: use illustration: "custom", icon: "AI", caption: "Chat assistant".
+  //    The icon and caption are optional. You can use an emoji for the icon.
   projects: [
     // PROJECT 1
     {
@@ -79,17 +85,32 @@ window.portfolio = {
       image: "",
       illustration: "game",
     },
+
+    // PROJECT 3
     {
-      branch: "game",
-      title: "notes app",
-      description: "a simple notes app that allows users to create, edit, and delete notes. It provides a user-friendly interface for organizing and managing personal notes.",
-      technologies: ["JavaScript", "HTML", "CSS","React"],
+      branch: "notes",
+      title: "Notes App",
+      description: "Create, edit and delete personal notes in a simple React app.",
+      technologies: ["React", "JavaScript", "HTML", "CSS"],
       github: "https://github.com/sathwikboorla2007/notes-app",
       demo: "https://notes-app-8xpw.vercel.app/",
       image: "",
-      illustration: "",
-    }
+      illustration: "notes",
+      caption: "Quick notes",
+    },
 
-    // PASTE A NEW PROJECT HERE
+    // PASTE A NEW PROJECT HERE. Copy the block below, including the final comma.
+    /*
+    {
+      branch: "new-project",
+      title: "My New Project",
+      description: "What the project does.",
+      technologies: ["React"],
+      github: "",
+      demo: "",
+      image: "",
+      illustration: "auto",
+    },
+    */
   ],
 };
