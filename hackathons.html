@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hackathons &amp; participation | Sathwik Boorla</title>
+        <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #111214; color: #eee; font-family: Arial, sans-serif; line-height: 1.5; }
+        main { width: min(100% - 40px, 920px); margin: 0 auto; padding: 48px 0 80px; }
+        a { color: #91d8c3; }
+        .back { text-decoration: none; font-size: 14px; }
+        .eyebrow { color: #ed998c; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin-top: 54px; }
+        h1 { font-size: clamp(32px, 5vw, 48px); letter-spacing: -.04em; margin: 8px 0; }
+        .intro { color: #bcbec2; margin: 0 0 32px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+        article { background: #1d1e20; border: 1px solid #343538; border-radius: 14px; padding: 20px; }
+        article h2 { font-size: 21px; margin: 0 0 4px; }
+        article p { color: #bcbec2; margin: 0 0 16px; font-size: 14px; }
+        img { display: block; width: 100%; height: auto; border-radius: 8px; }
+        .caption { display: inline-block; margin-top: 12px; font-size: 13px; text-decoration: none; }
+        a:focus-visible { outline: 2px solid #91d8c3; outline-offset: 4px; }
+        </style>
+        </head>
+    <body>
+    <main>
+    <a class="back" href="index.html#achievements">&larr; Back to portfolio</a>
+    <p class="eyebrow">Beyond the classroom</p>
+    <h1>Hackathons &amp; participation</h1>
+    <p class="intro">Certificates from events I participated in.</p>
+    <section class="grid" aria-label="Participation certificates">
+    <article>
+    <h2>PRAGYAAN 2.0</h2>
+    <p>Keshav Memorial Institute of Technology &middot; Participation</p>
+    <a href="assets/pragyaan.jpg"><img src="assets/pragyaan.jpg" alt="PRAGYAAN 2.0 participation certificate"></a>
+    <a class="caption" href="assets/pragyaan.jpg">View certificate &rarr;</a>
+    </article>
+    <article>
+    <h2>HackWithHyderabad 3.0</h2>
+    <p>Microsoft Office, Hyderabad &middot; Participation</p>
+    <a href="assets/hackwithhyderabad.jpg"><img src="assets/hackwithhyderabad.jpg" alt="HackWithHyderabad 3.0 participation certificate"></a>
+    <a class="caption" href="assets/hackwithhyderabad.jpg">View certificate &rarr;</a>
+    </article>
+    </section>
+    </main>
+    <script src="EDIT-ME.js"></script>
+<script>(window.portfolio.certificates || []).forEach((item) => { if (!item.url) return; const card = document.createElement("article"); const heading = document.createElement("h2"); heading.textContent = item.title || "Certificate"; card.append(heading); if (/\.(png|jpe?g|gif|webp)(?:[?#].*)?$/i.test(item.url)) { const imageLink = document.createElement("a"); imageLink.href = item.url; const image = document.createElement("img"); image.src = item.url; image.alt = item.title || "Certificate"; imageLink.append(image); card.append(imageLink); } const link = document.createElement("a"); link.className = "caption"; link.href = item.url; link.textContent = "View certificate →"; card.append(link); document.querySelector(".grid").append(card); });</script>
+</body>
+    </html>

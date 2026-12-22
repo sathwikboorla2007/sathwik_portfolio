@@ -1,0 +1,3134 @@
+<!doctype html>
+<!-- Made in Framer · framer.com -->
+<!-- Published Dec 17, 2026, 4:42 PM UTC -->
+<html dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content="Framer 50d5965" />
+    <!-- Edit the browser tab title here. Match the social titles below. -->
+    <title>Sathwik Boorla — Computer Science Student</title>
+    <link
+      rel="canonical"
+      href="https://chilly-potential-796362.framer.app/"
+      data-framer-generated-canonical
+    />
+    <meta
+      property="og:url"
+      content="https://chilly-potential-796362.framer.app/"
+    />
+    <meta
+      name="description"
+      content="Sathwik Boorla’s computer science portfolio. Explore web projects, coding achievements and experiments with demand forecasting."
+    />
+    <meta
+      name="framer-search-index"
+      content="./sites/2OO1nb0DbBbWFHyAlHY0hz/searchIndex-6kG1nzac9NGg.json"
+    />
+    <meta
+      name="framer-search-index-fallback"
+      content="./sites/2OO1nb0DbBbWFHyAlHY0hz/searchIndex-jElwhMRRu3K8.json"
+    />
+    <link
+      href="./sites/icons/default-favicon-light.v1.png"
+      rel="icon"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      href="./sites/icons/default-favicon-dark.v1.png"
+      rel="icon"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="./sites/icons/default-touch-icon.v3.png"
+    />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Sathwik Boorla — Computer Science Student"
+    />
+    <meta
+      property="og:description"
+      content="Sathwik Boorla’s computer science portfolio. Explore web projects, coding achievements and experiments with demand forecasting."
+    />
+    <!-- X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sathwik Boorla — Computer Science Student"
+    />
+    <meta
+      name="twitter:description"
+      content="Sathwik Boorla’s computer science portfolio. Explore web projects, coding achievements and experiments with demand forecasting."
+    />
+
+    <script>
+      try {
+        if (localStorage.getItem("__framer_force_showing_editorbar_since")) {
+          const n = document.createElement("link");
+          n.rel = "modulepreload";
+          n.href = "https://framer.com/edit/init.mjs";
+          document.head.appendChild(n);
+        }
+      } catch (e) {}
+    </script>
+    <script>
+      ((s, k, r) => {
+        let a = new Set(),
+          l = new Set(),
+          f = !1;
+        function F() {
+          f = !1;
+          let e = [...l];
+          l.clear();
+          for (let n of e) n();
+        }
+        function w(e) {
+          (l.add(e), !f && ((f = !0), requestAnimationFrame(F)));
+        }
+        function D() {
+          for (; a.size; ) {
+            let e = a.values().next().value;
+            (a.delete(e), e());
+          }
+        }
+        let M =
+            "scheduler" in s && "postTask" in scheduler
+              ? (e) => {
+                  scheduler.postTask(e, { priority: "background" });
+                }
+              : (e) => setTimeout(e, 1),
+          P = new Promise((e) => {
+            s.addEventListener("load", () => {
+              e();
+            });
+          }).then(() => {
+            P = void 0;
+          }),
+          B =
+            "scheduling" in navigator &&
+            typeof navigator.scheduling?.isInputPending == "function"
+              ? navigator.scheduling.isInputPending.bind(navigator.scheduling)
+              : () => !1;
+        async function U(e, n) {
+          a.add(e);
+          let t;
+          if ((n && r.readyState !== "complete" && (await P), !a.has(e)))
+            return;
+          if (r.hidden) {
+            (a.delete(e), e());
+            return;
+          }
+          let i = () => {
+            M(() => {
+              a.delete(e) && e();
+            });
+          };
+          w(() => {
+            B() ? w(i) : i();
+          });
+        }
+        function c(e, n = !1) {
+          if (r.hidden) {
+            e();
+            return;
+          }
+          U(e, n);
+        }
+        let p, g;
+        async function A() {
+          return new Promise((e) => {
+            let n = () => {
+              (a.delete(e), e());
+            };
+            ((g = n), setTimeout(n, 150), a.add(e));
+          });
+        }
+        function j(e) {
+          e.button === 0 && (p = A());
+        }
+        function v() {
+          ((p = void 0), g?.(), (g = void 0));
+        }
+        (r.addEventListener("mousedown", j, !0),
+          r.addEventListener("click", v, !0),
+          r.addEventListener(
+            "visibilitychange",
+            () => {
+              r.hidden && (D(), v());
+            },
+            !0,
+          ),
+          r.addEventListener(
+            "pagehide",
+            () => {
+              (v(), D());
+            },
+            !0,
+          ));
+        let S = r.addEventListener,
+          T = r.removeEventListener,
+          C = ["click", "auxclick", "mousedown", "keyup", "submit"];
+        function I(e, n) {
+          let t = [],
+            i = [],
+            o;
+          for (o in e) {
+            if (typeof e[o] == "function") continue;
+            let u = n[o];
+            u === void 0 ? i.push(o) : e[o] !== u && t.push(o);
+          }
+          (t.length || i.length) &&
+            console.log(
+              `Different: ${t.join(", ")}`,
+              `Missing: ${i.join(", ")}`,
+            );
+        }
+        let m = new WeakMap();
+        function W(e) {
+          let n = m.get(e);
+          if (n) return n;
+          let t = async function (o) {
+            let u;
+            (o.type === "mousedown" && o.button === 0 && (await p),
+              c(() => {
+                typeof e == "function" ? e.call(this, o) : e.handleEvent(o);
+              }));
+          };
+          return (m.set(e, t), t);
+        }
+        ((r.addEventListener = function (e, n, t) {
+          if (n && C.includes(e)) {
+            S.call(this, e, W(n), t);
+            return;
+          }
+          S.call(this, e, n, t);
+        }),
+          (r.removeEventListener = function (e, n, t) {
+            T.call(this, e, n, t);
+            let i = n && m.get(n);
+            i && T.call(this, e, i, t);
+          }));
+        function _(e) {
+          return function (...t) {
+            return (
+              c(() => {
+                e.apply(this, t);
+              }, !0),
+              !0
+            );
+          };
+        }
+        function G(e) {
+          if (e.__f) return;
+          let n = e.push;
+          (Object.defineProperty(e, "push", {
+            enumerable: !0,
+            get() {
+              return n;
+            },
+            set(t) {
+              t !== n && (n = t ? _(t) : void 0);
+            },
+          }),
+            Object.defineProperty(e, "__f", { enumerable: !1, value: !0 }));
+        }
+        function V() {
+          let e = s.dataLayer;
+          e &&
+            (G(e),
+            Object.defineProperty(s, "dataLayer", {
+              enumerable: !0,
+              get() {
+                return e;
+              },
+              set(n) {
+                n !== e && ((e = n), e && G(e));
+              },
+            }));
+        }
+        let y = new MutationObserver(() => {
+          if (r.readyState === "complete" && !("dataLayer" in s)) {
+            y.disconnect();
+            return;
+          }
+          "dataLayer" in s && (y.disconnect(), V());
+        });
+        y.observe(r.documentElement, { childList: !0, subtree: !0 });
+        function L(e, n) {
+          let t = e.__proto__[n] ?? e[n],
+            i,
+            o = 0;
+          function u(d) {
+            let E = o++;
+            function x(...O) {
+              ((i === void 0 || E >= i) && t.apply(this, O),
+                d &&
+                  c(() => {
+                    let b = i;
+                    i = b === void 0 ? E : Math.max(b, E);
+                    try {
+                      d.apply(this, O);
+                    } finally {
+                      i = b;
+                    }
+                  }));
+            }
+            return x;
+          }
+          let h = u();
+          Object.defineProperty(e, n, {
+            enumerable: !0,
+            get() {
+              return h;
+            },
+            set(d) {
+              d !== h && (h = d ? u(d) : void 0);
+            },
+          });
+        }
+        (L(k, "pushState"),
+          L(k, "replaceState"),
+          L(HTMLFormElement.prototype, "submit"));
+      })(window, window.history, document);
+    </script>
+    <!-- Start of headStart -->
+
+    <!-- End of headStart -->
+
+    <meta name="robots" content="max-image-preview:large" />
+    <!-- Start of headEnd -->
+
+    <!-- End of headEnd -->
+
+    <!-- All styling is in styles.css. Keep this file in the same folder. -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Git history follows the full page -->
+    <svg id="commit-map" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"></svg>
+    <script defer src="./signal-field.js"></script>
+    <!-- Start of bodyStart -->
+
+    <!-- End of bodyStart -->
+
+    <!--
+  PORTFOLIO EDITING GUIDE
+  Open EDIT-ME.js for your profile, social links and projects. The HTML below
+  provides the original example content and layout for those sections.
+  Use Ctrl+F to jump to a section below. The same numbers appear in styles.css.
+  01 Navigation    02 Home    03 About    04 Skills
+  05 Projects      06 Education    07 Achievements    08 Contact
+
+  Change the words between opening and closing tags. For links, edit href.
+  data-framer-name is a layer label. Changing it alone will not change the visible text.
+  Keep class, id, data attributes and Framer's short marker comments intact.
+  Some headings and menu links appear twice for different screen sizes. Edit both copies.
+  For the browser title and search description, see the head above.
+
+  This is an exported snapshot. Framer's JavaScript can restore its bundled content
+  after loading. Preview with Live Server and refresh. If an edit reverts, make it
+  in the Framer project and export again. Local edits do not update the live site.
+-->
+    <div
+      id="main"
+      data-framer-hydrate-v2='{"routeId":"augiA20Il","localeId":"default","breakpoints":[{"hash":"72rtr7","mediaQuery":"(min-width: 1200px)"},{"hash":"8347fc","mediaQuery":"(min-width: 810px) and (max-width: 1199.98px)"},{"hash":"t2in1e","mediaQuery":"(max-width: 809.98px)"}]}'
+      data-framer-ssr-released-at="2026-12-15T09:03:49.940Z"
+      data-framer-page-optimized-at="2026-12-17T16:43:01.028Z"
+      data-framer-generated-page
+    >
+      <!--$-->
+      <div
+        data-framer-root
+        class="framer-wmenw framer-72rtr7"
+        data-look="page-1"
+      >
+        <!-- ===== 01 Navigation =====
+     Edit menu labels and matching #section links together. -->
+        <div
+          class="framer-1497aik"
+          data-border="true"
+          data-framer-appear-id="1497aik"
+          data-framer-name="Navigation"
+          data-look="navigation-1"
+        >
+          <!--$-->
+          <a
+            class="framer-7znkc5 framer-lux5qc"
+            data-border="true"
+            data-framer-name="S"
+            href="#home"
+            tabindex="0"
+          >
+            <div
+              class="framer-1f9t0gd"
+              data-framer-name="S"
+              data-framer-component-type="RichTextContainer"
+              data-look="navigation-2"
+            >
+              <p dir="auto" data-look="navigation-3" class="framer-text">S</p>
+            </div>
+          </a>
+          <!--/$-->
+          <div class="framer-m3glmp" data-framer-name="Menu">
+            <div class="ssr-variant hidden-t2in1e">
+              <div
+                class="framer-1srr02p"
+                data-framer-name="About"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-4" class="framer-text">
+                  <!--$--><a class="framer-text" href="#about">About</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+              <div
+                class="framer-1srr02p"
+                data-framer-name="About"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-5" class="framer-text">
+                  <!--$--><a class="framer-text" href="#about">About</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-t2in1e">
+              <div
+                class="framer-wlr4gk"
+                data-framer-name="Projects"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-4" class="framer-text">
+                  <!--$--><a class="framer-text" href="#projects">Projects</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+              <div
+                class="framer-wlr4gk"
+                data-framer-name="Projects"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-5" class="framer-text">
+                  <!--$--><a class="framer-text" href="#projects">Projects</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-t2in1e">
+              <div
+                class="framer-5agbs7"
+                data-framer-name="Education"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-4" class="framer-text">
+                  <!--$--><a class="framer-text" href="#education">Education</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+              <div
+                class="framer-5agbs7"
+                data-framer-name="Education"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-5" class="framer-text">
+                  <!--$--><a class="framer-text" href="#education">Education</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-t2in1e">
+              <div
+                class="framer-1in12nn"
+                data-framer-name="Achievements"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-4" class="framer-text">
+                  <!--$--><a class="framer-text" href="#achievements"
+                    >Achievements</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+              <div
+                class="framer-1in12nn"
+                data-framer-name="Achievements"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-5" class="framer-text">
+                  <!--$--><a class="framer-text" href="#achievements"
+                    >Achievements</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-t2in1e">
+              <div
+                class="framer-izp20y"
+                data-framer-name="Contact"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-4" class="framer-text">
+                  <!--$--><a class="framer-text" href="#contact">Contact</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+              <div
+                class="framer-izp20y"
+                data-framer-name="Contact"
+                data-framer-component-type="RichTextContainer"
+                data-look="navigation-2"
+              >
+                <p dir="auto" data-look="navigation-5" class="framer-text">
+                  <!--$--><a class="framer-text" href="#contact">Contact</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+          </div>
+          <!--$-->
+          <a
+            class="framer-757hzc framer-lux5qc"
+            data-border="true"
+            data-framer-name="Request résumé ↗"
+            href="#contact"
+            tabindex="0"
+          >
+            <div
+              class="framer-4gz2ye"
+              data-framer-name="Request résumé ↗"
+              data-framer-component-type="RichTextContainer"
+              data-look="navigation-2"
+            >
+              <p dir="auto" data-look="navigation-3" class="framer-text">Request résumé ↗</p>
+            </div>
+          </a>
+          <!--/$-->
+        </div>
+
+        <!-- ===== 02 Home =====
+     Edit your photo, name and headline in EDIT-ME.js. -->
+        <div class="framer-1v1p5n2" data-framer-name="Hero Section" id="home">
+          <div
+            class="framer-lfl6qi"
+            data-border="true"
+            data-framer-appear-id="lfl6qi"
+            data-framer-name="Profile • replace with photo"
+            data-look="home-1"
+          >
+            <div
+              class="framer-pvv9zu"
+              data-framer-name="SB"
+              data-framer-component-type="RichTextContainer"
+              data-look="home-2"
+            >
+              <p dir="auto" data-look="home-3" class="framer-text">SB</p>
+            </div>
+            <div
+              class="framer-11dhq2i"
+              data-border="true"
+              data-framer-name="Accent"
+            ></div>
+          </div>
+          <div class="ssr-variant hidden-t2in1e">
+            <div
+              class="framer-11i3ehk"
+              data-framer-appear-id="11i3ehk"
+              data-framer-name="Name"
+              data-framer-component-type="RichTextContainer"
+              data-look="home-1"
+            >
+              <h1 dir="auto" data-look="home-4" class="framer-text">Hi, I’m Sathwik Boorla.</h1>
+            </div>
+          </div>
+          <div class="ssr-variant hidden-8347fc hidden-72rtr7">
+            <div
+              class="framer-11i3ehk"
+              data-framer-appear-id="11i3ehk"
+              data-framer-name="Name"
+              data-framer-component-type="RichTextContainer"
+              data-look="home-1"
+            >
+              <h1 dir="auto" data-look="home-5" class="framer-text">Hi, I’m Sathwik Boorla.</h1>
+            </div>
+          </div>
+          <div
+            class="framer-1jglxef"
+            data-framer-appear-id="1jglxef"
+            data-framer-name="Headline"
+            data-framer-component-type="RichTextContainer"
+            data-look="home-1"
+          >
+            <p dir="auto" data-look="home-6" class="framer-text">I’m a Computer Science and Engineering student. I love asking “What if?” and writing the code to find out.</p>
+          </div>
+          <div
+            class="framer-zqldh9 hidden-8347fc hidden-t2in1e"
+            data-framer-name="Graphite shape"
+            data-look="home-7"
+          ></div>
+          <div
+            class="framer-wa1jh0 hidden-8347fc hidden-t2in1e"
+            data-framer-name="Graphite shape"
+            data-look="home-8"
+          ></div>
+          <!-- Actions -->
+          <div
+            class="framer-1wndxlh"
+            data-framer-appear-id="1wndxlh"
+            data-framer-name="Actions"
+            data-look="home-1"
+          >
+            <!--$-->
+            <a
+              class="framer-ruhv0a framer-lux5qc"
+              data-border="true"
+              data-framer-name="View projects ↓"
+              href="#projects"
+              tabindex="0"
+            >
+              <div
+                class="framer-bncfaq"
+                data-framer-name="View projects ↓"
+                data-framer-component-type="RichTextContainer"
+                data-look="home-2"
+              >
+                <p dir="auto" data-look="home-9" class="framer-text">View projects ↓</p>
+              </div>
+            </a>
+            <!--/$-->
+            <!--$-->
+            <a
+              class="framer-qbunzt framer-lux5qc"
+              data-border="true"
+              data-framer-name="LinkedIn ↗"
+              href="https://www.linkedin.com/in/sathwik-boorla/"
+              target="_blank"
+              tabindex="0"
+            >
+              <div
+                class="framer-1rh3wk5"
+                data-framer-name="LinkedIn ↗"
+                data-framer-component-type="RichTextContainer"
+                data-look="home-2"
+              >
+                <p dir="auto" data-look="home-10" class="framer-text">LinkedIn ↗</p>
+              </div>
+            </a>
+            <!--/$-->
+          </div>
+          <!--$-->
+          <a
+            class="framer-zy9v0r framer-lux5qc"
+            data-framer-appear-id="zy9v0r"
+            data-framer-name="Scroll"
+            href="#about"
+            tabindex="0"
+            data-look="home-1"
+          >
+            <div
+              class="framer-1kvpdtx"
+              data-framer-name="Scroll down"
+              data-framer-component-type="RichTextContainer"
+              data-look="home-2"
+            >
+              <p dir="auto" data-look="home-11" class="framer-text">Scroll down</p>
+            </div>
+            <div
+              class="framer-vjylq8"
+              data-framer-name="↓"
+              data-framer-component-type="RichTextContainer"
+              data-look="home-12"
+            >
+              <p dir="auto" data-look="home-13" class="framer-text">↓</p>
+            </div>
+          </a>
+          <!--/$-->
+        </div>
+
+        <!-- ===== 03 About =====
+     Edit your profile in EDIT-ME.js. Project count is automatic. -->
+        <div class="framer-1k55gal" data-framer-name="About Section" id="about">
+          <div class="framer-jgske" data-framer-name="Background &amp; skills">
+            <div
+              class="framer-rd83xd"
+              data-framer-name="✦"
+              data-framer-component-type="RichTextContainer"
+              data-look="about-1"
+            >
+              <p dir="auto" data-look="about-2" class="framer-text">✦</p>
+            </div>
+            <div
+              class="framer-1hqs7c3"
+              data-framer-name="Background &amp; skills"
+              data-framer-component-type="RichTextContainer"
+              data-look="about-1"
+            >
+              <p dir="auto" data-look="about-3" class="framer-text">Background &amp; skills</p>
+            </div>
+          </div>
+          <div
+            class="framer-1xtooo7"
+            data-framer-name="about heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="about-4"
+          >
+            <h2 dir="auto" data-look="about-5" class="framer-text">About Me</h2>
+          </div>
+          <div
+            class="framer-13oegd1"
+            data-framer-name="Portrait and introduction"
+          >
+            <div
+              class="framer-kq3hg5"
+              data-border="true"
+              data-framer-name="LinkedIn profile"
+              data-look="about-4"
+            >
+              <div
+                class="framer-c5kzuj"
+                data-border="true"
+                data-framer-name="Portrait outline"
+              >
+                <!-- Portrait placeholder -->
+                <div
+                  class="framer-1dhq9xd"
+                  data-border="true"
+                  data-framer-name="Portrait placeholder"
+                >
+                  <div
+                    class="framer-ergtp0"
+                    data-framer-name="SB"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-6" class="framer-text">SB</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Name and college -->
+              <div class="framer-lna64x" data-framer-name="Name and college">
+                <div
+                  class="framer-1eq4xov"
+                  data-framer-name="Sathwik Boorla"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="about-1"
+                >
+                  <p dir="auto" data-look="about-7" class="framer-text">Sathwik Boorla</p>
+                </div>
+                <div
+                  class="framer-5o5pqi"
+                  data-framer-name="B.Tech CSE  ·  KMIT"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="about-1"
+                >
+                  <p dir="auto" data-look="about-8" class="framer-text">B.Tech CSE · KMIT</p>
+                </div>
+              </div>
+              <!--$-->
+              <a
+                class="framer-1jwfh4l framer-lux5qc"
+                data-border="true"
+                data-framer-name="LinkedIn profile"
+                href="https://www.linkedin.com/in/sathwik-boorla/"
+                target="_blank"
+                tabindex="0"
+              >
+                <div class="framer-1oe2n3g" data-framer-name="LinkedIn">
+                  <div
+                    class="framer-1g6racn"
+                    data-framer-name="in"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-9" class="framer-text">in</p>
+                  </div>
+                </div>
+                <div
+                  class="framer-azrryu"
+                  data-framer-name="View LinkedIn ↗"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="about-1"
+                >
+                  <p dir="auto" data-look="about-10" class="framer-text">View LinkedIn ↗</p>
+                </div>
+              </a>
+              <!--/$-->
+            </div>
+            <div
+              class="framer-1i9qpsb"
+              data-framer-name="Profile and strengths"
+              data-look="about-4"
+            >
+              <!-- Highlights -->
+              <div class="framer-6i9pc6" data-framer-name="Highlights">
+                <div
+                  class="framer-1yjzmpu"
+                  data-border="true"
+                  data-framer-name="LeetCode"
+                >
+                  <div
+                    class="framer-194uv35"
+                    data-framer-name="100+"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-11" class="framer-text">100+</p>
+                  </div>
+                  <div
+                    class="framer-12e3jrr"
+                    data-framer-name="LeetCode"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-12" class="framer-text">LeetCode</p>
+                  </div>
+                </div>
+                <div
+                  class="framer-prsq5j"
+                  data-border="true"
+                  data-framer-name="CGPA"
+                >
+                  <div
+                    class="framer-vn003z"
+                    data-framer-name="9.0"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-13" class="framer-text">9.0</p>
+                  </div>
+                  <div
+                    class="framer-e8tjz2"
+                    data-framer-name="CGPA"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-12" class="framer-text">CGPA</p>
+                  </div>
+                </div>
+                <div
+                  class="framer-fx9tl9"
+                  data-border="true"
+                  data-framer-name="Projects"
+                >
+                  <div
+                    class="framer-10m3sje"
+                    data-framer-name="3"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-14" class="framer-text">3</p>
+                  </div>
+                  <div
+                    class="framer-1qxvvlo"
+                    data-framer-name="Projects"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="about-1"
+                  >
+                    <p dir="auto" data-look="about-12" class="framer-text">Projects</p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="framer-lrbrdw"
+                data-framer-name="I study Computer Science and Engineering at Keshav Memorial Institute of Technology. My favorite part of solving a problem is finding the small question that makes it easier to tackle."
+                data-framer-component-type="RichTextContainer"
+                data-look="about-1"
+              >
+                <p dir="auto" data-look="about-15" class="framer-text">I study Computer Science and Engineering at Keshav Memorial Institute of Technology. My favorite part of solving a problem is finding the small question that makes it easier to tackle.</p>
+              </div>
+              <div
+                class="framer-1ll7j6y"
+                data-framer-name="For my retail project, that question was simple. Which products might run out next week? I’m using Node.js and Express to explore demand forecasting, building interfaces with React, and learning about deep learning."
+                data-framer-component-type="RichTextContainer"
+                data-look="about-1"
+              >
+                <p dir="auto" data-look="about-16" class="framer-text">Which products might sell out next week? That question led me to build a demand forecasting tool with Node.js and Express. I also use React to build interfaces like my expense tracker, and I’m now exploring deep learning.</p>
+              </div>
+              <!--$-->
+              <a
+                class="framer-zefh0n framer-lux5qc"
+                data-framer-name="Contact"
+                href="#contact"
+                tabindex="0"
+              >
+                <div
+                  class="framer-jgq7y1"
+                  data-framer-name="Let’s talk ↗"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="about-1"
+                >
+                  <p dir="auto" data-look="about-17" class="framer-text">Let’s talk ↗</p>
+                </div>
+              </a>
+              <!--/$-->
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 04 Skills =====
+     Edit the stack lists in EDIT-ME.js. The HTML below supplies the pill designs. -->
+        <div
+          class="framer-tvy4md"
+          data-framer-name="Skills Section"
+          id="skills"
+        >
+          <div
+            class="framer-1vdvsmv"
+            data-framer-name="skills heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="skills-1"
+          >
+            <h2 dir="auto" data-look="skills-2" class="framer-text">My Tech Stack</h2>
+          </div>
+          <div class="framer-i4qbar" data-framer-name="Skill categories">
+            <div class="framer-7zbkof" data-framer-name="Skill row 1">
+              <!-- START CARD Languages -->
+              <div
+                class="framer-tfnmk0"
+                data-border="true"
+                data-framer-name="Languages"
+                data-look="skills-1"
+              >
+                <div
+                  class="framer-1g6b1jm"
+                  data-framer-name="LANGUAGES"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="skills-3"
+                >
+                  <p dir="auto" data-look="skills-4" class="framer-text">LANGUAGES</p>
+                </div>
+                <div class="framer-18wqd8q" data-framer-name="Skills">
+                  <!-- START SKILL C -->
+                  <div class="framer-5362j" data-framer-name="C">
+                    <div
+                      class="framer-1y2r4gy"
+                      data-framer-name="C"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">C</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL C -->
+                  <!-- START SKILL Python -->
+                  <div class="framer-1sf8e4t" data-framer-name="Python">
+                    <div
+                      class="framer-1k11nfd"
+                      data-framer-name="Python"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">Python</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL Python -->
+                  <!-- START SKILL JavaScript -->
+                  <div class="framer-ae82vx" data-framer-name="JavaScript">
+                    <div
+                      class="framer-o1exer"
+                      data-framer-name="JavaScript"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">JavaScript</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL JavaScript -->
+                </div>
+              </div>
+              <!-- END CARD Languages -->
+              <!-- START CARD Frontend -->
+              <div
+                class="framer-ei1d8s"
+                data-border="true"
+                data-framer-name="Frontend"
+                data-look="skills-1"
+              >
+                <div
+                  class="framer-1n653kz"
+                  data-framer-name="FRONTEND"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="skills-3"
+                >
+                  <p dir="auto" data-look="skills-4" class="framer-text">FRONTEND</p>
+                </div>
+                <div class="framer-uf8a3c" data-framer-name="Skills">
+                  <!-- START SKILL React -->
+                  <div class="framer-egxmgy" data-framer-name="React">
+                    <div
+                      class="framer-12ud40c"
+                      data-framer-name="React"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">React</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL React -->
+                  <!-- START SKILL HTML -->
+                  <div class="framer-10x7cep" data-framer-name="HTML">
+                    <div
+                      class="framer-fjv795"
+                      data-framer-name="HTML"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">HTML</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL HTML -->
+                  <!-- START SKILL CSS -->
+                  <div class="framer-4fz2gs" data-framer-name="CSS">
+                    <div
+                      class="framer-1i182z1"
+                      data-framer-name="CSS"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">CSS</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL CSS -->
+                </div>
+              </div>
+              <!-- END CARD Frontend -->
+            </div>
+            <div class="framer-1k4rxyj" data-framer-name="Skill row 2">
+              <!-- START CARD Backend & databases -->
+              <div
+                class="framer-1xpirx5"
+                data-border="true"
+                data-framer-name="Backend &amp; databases"
+                data-look="skills-1"
+              >
+                <div
+                  class="framer-1llz963"
+                  data-framer-name="BACKEND &amp; DATABASES"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="skills-3"
+                >
+                  <p dir="auto" data-look="skills-4" class="framer-text">BACKEND &amp; DATABASES</p>
+                </div>
+                <div class="framer-1r0qoas" data-framer-name="Skills">
+                  <!-- START SKILL Node.js -->
+                  <div class="framer-1109lio" data-framer-name="Node.js">
+                    <div
+                      class="framer-1b0f4zp"
+                      data-framer-name="Node.js"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">Node.js</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL Node.js -->
+                  <!-- START SKILL Express.js -->
+                  <div class="framer-11c12oj" data-framer-name="Express.js">
+                    <div
+                      class="framer-1cj5zob"
+                      data-framer-name="Express.js"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">Express.js</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL Express.js -->
+                  <!-- START SKILL MySQL -->
+                  <div class="framer-q1i0oe" data-framer-name="MySQL">
+                    <div
+                      class="framer-hjxcc6"
+                      data-framer-name="MySQL"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">MySQL</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL MySQL -->
+                  <!-- START SKILL MongoDB -->
+                  <div class="framer-uriygk" data-framer-name="MongoDB">
+                    <div
+                      class="framer-lvuqdc"
+                      data-framer-name="MongoDB"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">MongoDB</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL MongoDB -->
+                </div>
+              </div>
+              <!-- END CARD Backend & databases -->
+              <!-- START CARD Developer tools -->
+              <div
+                class="framer-67xncv"
+                data-border="true"
+                data-framer-name="Developer tools"
+                data-look="skills-1"
+              >
+                <div
+                  class="framer-1xligg2"
+                  data-framer-name="DEVELOPER TOOLS"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="skills-3"
+                >
+                  <p dir="auto" data-look="skills-4" class="framer-text">DEVELOPER TOOLS</p>
+                </div>
+                <div class="framer-1qkibzn" data-framer-name="Skills">
+                  <!-- START SKILL Git -->
+                  <div class="framer-piefyu" data-framer-name="Git">
+                    <div
+                      class="framer-1s9vzkh"
+                      data-framer-name="Git"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">Git</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL Git -->
+                  <!-- START SKILL GitHub -->
+                  <div class="framer-1lc0eyl" data-framer-name="GitHub">
+                    <div
+                      class="framer-1ykmlno"
+                      data-framer-name="GitHub"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">GitHub</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL GitHub -->
+                  <!-- START SKILL VS Code -->
+                  <div class="framer-hs3u5k" data-framer-name="VS Code">
+                    <div
+                      class="framer-1vjzrxh"
+                      data-framer-name="VS Code"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="skills-3"
+                    >
+                      <p dir="auto" data-look="skills-5" class="framer-text">VS Code</p>
+                    </div>
+                  </div>
+                  <!-- END SKILL VS Code -->
+                </div>
+              </div>
+              <!-- END CARD Developer tools -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 05 Projects =====
+     Open EDIT-ME.js and find PROJECT 1, 2 or 3. The cards below are layout templates only. -->
+        <div
+          class="framer-tlnrp5"
+          data-framer-name="Projects Section"
+          id="projects"
+        >
+          <div class="framer-1penrl2" data-framer-name="Selected work">
+            <div
+              class="framer-eehzdo"
+              data-framer-name="✦"
+              data-framer-component-type="RichTextContainer"
+              data-look="projects-1"
+            >
+              <p dir="auto" data-look="projects-2" class="framer-text">✦</p>
+            </div>
+            <div
+              class="framer-lqtt5p"
+              data-framer-name="Selected work"
+              data-framer-component-type="RichTextContainer"
+              data-look="projects-1"
+            >
+              <p dir="auto" data-look="projects-3" class="framer-text">Selected work</p>
+            </div>
+          </div>
+          <div
+            class="framer-znmzje"
+            data-framer-name="projects heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="projects-4"
+          >
+            <h2 dir="auto" data-look="projects-5" class="framer-text">My Projects</h2>
+          </div>
+          <!-- START PROJECT LIST -->
+          <div class="framer-g1a5x4" data-framer-name="Projects">
+            <!-- START PROJECT Retail Demand Forecasting -->
+            <div
+              class="framer-1b8yaar"
+              data-border="true"
+              data-framer-name="Retail Demand Forecasting"
+              data-look="projects-4"
+            >
+              <!-- Illustration -->
+              <div class="framer-17mb1ka" data-framer-name="Illustration">
+                <div class="framer-eq1s13" data-framer-name="Preview">
+                  <div class="framer-10owkkq" data-framer-name="Demand"></div>
+                  <div class="framer-egq3d" data-framer-name="Demand"></div>
+                  <div class="framer-arlv64" data-framer-name="Demand"></div>
+                  <div class="framer-f9h9xv" data-framer-name="Demand"></div>
+                  <div class="framer-1p2f17x" data-framer-name="Demand"></div>
+                  <div class="framer-fr9xor" data-framer-name="Demand"></div>
+                  <div class="framer-ov58zo" data-framer-name="Demand"></div>
+                </div>
+                <div
+                  class="framer-egkast"
+                  data-framer-name="DEMAND FORECAST"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="projects-1"
+                >
+                  <p dir="auto" data-look="projects-6" class="framer-text">DEMAND FORECAST</p>
+                </div>
+              </div>
+              <!-- Project details -->
+              <div class="framer-zwieb9" data-framer-name="Project details">
+                <div class="framer-v1wrn5" data-framer-name="Overview">
+                  <div
+                    class="framer-1aiajhb"
+                    data-framer-name="Retail Demand Forecasting"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <h3 dir="auto" data-look="projects-7" class="framer-text">Retail Demand Forecasting</h3>
+                  </div>
+                  <div
+                    class="framer-1jtsmfw"
+                    data-framer-name="Estimates next week’s demand and flags products that could run out of stock before the next restock."
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <p dir="auto" data-look="projects-8" class="framer-text">Estimates next week’s demand and flags products that could run out of stock before the next restock.</p>
+                  </div>
+                </div>
+                <!-- Stack -->
+                <div class="framer-1hpk3ne" data-framer-name="Stack">
+                  <div class="framer-tvjuoj" data-framer-name="Node.js">
+                    <div
+                      class="framer-cwpvf6"
+                      data-framer-name="Node.js"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-9" class="framer-text">Node.js</p>
+                    </div>
+                  </div>
+                  <div class="framer-6artdi" data-framer-name="Express.js">
+                    <div
+                      class="framer-1mmt9u8"
+                      data-framer-name="Express.js"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-9" class="framer-text">Express.js</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Project links -->
+                <div class="framer-k5fw94" data-framer-name="Project links">
+                  <!--$-->
+                  <a
+                    class="framer-1lt7x78 framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="GitHub ↗"
+                    href="https://github.com/sathwikboorla2007/"
+                    target="_blank"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-1g6oqql"
+                      data-framer-name="GitHub ↗"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-10" class="framer-text">GitHub ↗</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                  <!--$-->
+                  <a
+                    class="framer-19fcozg framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="Request demo"
+                    href="#contact"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-r9zw8j"
+                      data-framer-name="Request demo"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-11" class="framer-text">Request demo</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                </div>
+              </div>
+            </div>
+            <!-- END PROJECT Retail Demand Forecasting -->
+            <!-- START PROJECT Expense Tracker -->
+            <div
+              class="framer-kpdxff"
+              data-border="true"
+              data-framer-name="Expense Tracker"
+              data-look="projects-4"
+            >
+              <!-- Illustration -->
+              <div class="framer-tum2qd" data-framer-name="Illustration">
+                <div class="framer-vlzgbx" data-framer-name="Preview">
+                  <div class="framer-1a8y4st" data-framer-name="Receipt">
+                    <div
+                      class="framer-1595crs"
+                      data-framer-name="₹"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-12" class="framer-text">₹</p>
+                    </div>
+                    <div class="framer-1ikprhh" data-framer-name="Item"></div>
+                    <div class="framer-1twa0k1" data-framer-name="Item"></div>
+                    <div class="framer-15wl5kw" data-framer-name="Item"></div>
+                  </div>
+                </div>
+                <div
+                  class="framer-1ke1g9j"
+                  data-framer-name="EXPENSE LOG"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="projects-1"
+                >
+                  <p dir="auto" data-look="projects-13" class="framer-text">EXPENSE LOG</p>
+                </div>
+              </div>
+              <!-- Project details -->
+              <div class="framer-52aqf6" data-framer-name="Project details">
+                <div class="framer-1wbw73i" data-framer-name="Overview">
+                  <div
+                    class="framer-1aszuib"
+                    data-framer-name="Expense Tracker"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <h3 dir="auto" data-look="projects-7" class="framer-text">Expense Tracker</h3>
+                  </div>
+                  <div
+                    class="framer-1nwzbwh"
+                    data-framer-name="Enter an item and its cost to build a list of purchases and review where your money goes."
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <p dir="auto" data-look="projects-8" class="framer-text">Enter an item and its cost to build a list of purchases and review where your money goes.</p>
+                  </div>
+                </div>
+                <!-- Stack -->
+                <div class="framer-1ig3rjl" data-framer-name="Stack">
+                  <div class="framer-19tfd5k" data-framer-name="React">
+                    <div
+                      class="framer-6kopes"
+                      data-framer-name="React"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-14" class="framer-text">React</p>
+                    </div>
+                  </div>
+                  <div class="framer-81cbkw" data-framer-name="JavaScript">
+                    <div
+                      class="framer-152ny9r"
+                      data-framer-name="JavaScript"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-14" class="framer-text">JavaScript</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Project links -->
+                <div class="framer-wyf72p" data-framer-name="Project links">
+                  <!--$-->
+                  <a
+                    class="framer-1vfx1kh framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="GitHub ↗"
+                    href="https://github.com/sathwikboorla2007/"
+                    target="_blank"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-sad666"
+                      data-framer-name="GitHub ↗"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-10" class="framer-text">GitHub ↗</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                  <!--$-->
+                  <a
+                    class="framer-1g60gdw framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="Request demo"
+                    href="#contact"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-1x64hv4"
+                      data-framer-name="Request demo"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-11" class="framer-text">Request demo</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                </div>
+              </div>
+            </div>
+            <!-- END PROJECT Expense Tracker -->
+            <!-- START PROJECT Rock Paper Scissors -->
+            <div
+              class="framer-14df6fe"
+              data-border="true"
+              data-framer-name="Rock Paper Scissors"
+              data-look="projects-4"
+            >
+              <!-- Illustration -->
+              <div class="framer-k9itao" data-framer-name="Illustration">
+                <div class="framer-11ab7vi" data-framer-name="Preview">
+                  <div class="framer-10vqhce" data-framer-name="Move">
+                    <div
+                      class="framer-1euj47v"
+                      data-framer-name="✊"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-15" class="framer-text">✊</p>
+                    </div>
+                  </div>
+                  <div class="framer-1i8neko" data-framer-name="Move">
+                    <div
+                      class="framer-10cfs24"
+                      data-framer-name="✋"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-15" class="framer-text">✋</p>
+                    </div>
+                  </div>
+                  <div class="framer-qi9d96" data-framer-name="Move">
+                    <div
+                      class="framer-4v31wp"
+                      data-framer-name="✌️"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-15" class="framer-text">✌️</p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="framer-131j31i"
+                  data-framer-name="PLAYER  VS  CPU"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="projects-1"
+                >
+                  <p dir="auto" data-look="projects-16" class="framer-text">PLAYER VS CPU</p>
+                </div>
+              </div>
+              <!-- Project details -->
+              <div class="framer-46apbw" data-framer-name="Project details">
+                <div class="framer-2037vx" data-framer-name="Overview">
+                  <div
+                    class="framer-359svc"
+                    data-framer-name="Rock Paper Scissors"
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <h3 dir="auto" data-look="projects-7" class="framer-text">Rock Paper Scissors</h3>
+                  </div>
+                  <div
+                    class="framer-1vgw8tx"
+                    data-framer-name="Play against the computer and track your wins, losses and ties across rounds."
+                    data-framer-component-type="RichTextContainer"
+                    data-look="projects-1"
+                  >
+                    <p dir="auto" data-look="projects-8" class="framer-text">Play against the computer and track your wins, losses and ties across rounds.</p>
+                  </div>
+                </div>
+                <!-- Stack -->
+                <div class="framer-fevbmb" data-framer-name="Stack">
+                  <div class="framer-mrow6p" data-framer-name="JavaScript">
+                    <div
+                      class="framer-gs4lxk"
+                      data-framer-name="JavaScript"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-17" class="framer-text">JavaScript</p>
+                    </div>
+                  </div>
+                  <div class="framer-1ecuskb" data-framer-name="HTML">
+                    <div
+                      class="framer-oq3sa1"
+                      data-framer-name="HTML"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-17" class="framer-text">HTML</p>
+                    </div>
+                  </div>
+                  <div class="framer-t2k5dm" data-framer-name="CSS">
+                    <div
+                      class="framer-1w79801"
+                      data-framer-name="CSS"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-17" class="framer-text">CSS</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Project links -->
+                <div class="framer-zzsewf" data-framer-name="Project links">
+                  <!--$-->
+                  <a
+                    class="framer-py3pqx framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="GitHub ↗"
+                    href="https://github.com/sathwikboorla2007/"
+                    target="_blank"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-1ma6pt0"
+                      data-framer-name="GitHub ↗"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-10" class="framer-text">GitHub ↗</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                  <!--$-->
+                  <a
+                    class="framer-mgjn7l framer-lux5qc"
+                    data-border="true"
+                    data-framer-name="Request demo"
+                    href="#contact"
+                    tabindex="0"
+                  >
+                    <div
+                      class="framer-1at80v6"
+                      data-framer-name="Request demo"
+                      data-framer-component-type="RichTextContainer"
+                      data-look="projects-1"
+                    >
+                      <p dir="auto" data-look="projects-11" class="framer-text">Request demo</p>
+                    </div>
+                  </a>
+                  <!--/$-->
+                </div>
+              </div>
+            </div>
+            <!-- END PROJECT Rock Paper Scissors -->
+          </div>
+          <!-- END PROJECT LIST -->
+        </div>
+
+        <!-- ===== 06 Education =====
+     Edit each school, date and grade inside its own card. -->
+        <div
+          class="framer-113fj1a"
+          data-framer-name="Education Section"
+          id="education"
+        >
+          <div class="framer-wbu6zg" data-framer-name="Class of 2029">
+            <div
+              class="framer-1tf7h32"
+              data-framer-name="✦"
+              data-framer-component-type="RichTextContainer"
+              data-look="education-1"
+            >
+              <p dir="auto" data-look="education-2" class="framer-text">✦</p>
+            </div>
+            <div
+              class="framer-1vw73p8"
+              data-framer-name="Class of 2029"
+              data-framer-component-type="RichTextContainer"
+              data-look="education-1"
+            >
+              <p dir="auto" data-look="education-3" class="framer-text">Class of 2029</p>
+            </div>
+          </div>
+          <div
+            class="framer-1rcrv2i"
+            data-framer-name="education heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="education-4"
+          >
+            <h2 dir="auto" data-look="education-5" class="framer-text">Education</h2>
+          </div>
+          <div class="framer-cyeq2j" data-framer-name="Cards">
+            <!-- START CARD B.Tech -->
+            <div
+              class="framer-ld8nmm"
+              data-border="true"
+              data-framer-name="B.Tech"
+              data-look="education-4"
+            >
+              <div class="framer-271sjx" data-framer-name="Second year">
+                <div
+                  class="framer-4ksqk7"
+                  data-framer-name="Second year"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="education-1"
+                >
+                  <p dir="auto" data-look="education-6" class="framer-text">Second year</p>
+                </div>
+              </div>
+              <div
+                class="framer-at6zva"
+                data-framer-name="B.Tech"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <h3 dir="auto" data-look="education-7" class="framer-text">B.Tech</h3>
+              </div>
+              <div
+                class="framer-1z0ciwd"
+                data-framer-name="Computer Science and Engineering"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-8" class="framer-text">Computer Science and Engineering</p>
+              </div>
+              <div
+                class="framer-yh2j0c"
+                data-framer-name="Keshav Memorial Institute of Technology, Hyderabad"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-9" class="framer-text">Keshav Memorial Institute of Technology, Hyderabad</p>
+              </div>
+              <div
+                class="framer-1xf7b46"
+                data-framer-name="9.0 CGPA  ·  Class of 2029"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-10" class="framer-text">9.0 CGPA · Class of 2029</p>
+              </div>
+            </div>
+            <!-- END CARD B.Tech -->
+            <!-- START CARD Intermediate -->
+            <div
+              class="framer-98sryy"
+              data-border="true"
+              data-framer-name="Intermediate"
+              data-look="education-4"
+            >
+              <div class="framer-gpjlic" data-framer-name="Classes 11–12">
+                <div
+                  class="framer-1p069g1"
+                  data-framer-name="Classes 11–12"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="education-1"
+                >
+                  <p dir="auto" data-look="education-11" class="framer-text">Classes 11–12</p>
+                </div>
+              </div>
+              <div
+                class="framer-1n4bslh"
+                data-framer-name="Intermediate"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <h3 dir="auto" data-look="education-7" class="framer-text">Intermediate</h3>
+              </div>
+              <div
+                class="framer-1y87yj6"
+                data-framer-name="Higher secondary education"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-8" class="framer-text">Sri Chaitanya Junior College, ECIL, Hyderabad</p>
+              </div>
+              <div
+                class="framer-hxui63"
+                data-framer-name="979 marks"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-12" class="framer-text">979 marks</p>
+              </div>
+              <div
+                class="framer-154ii01"
+                data-framer-name="EAMCET rank · 4,748
+JEE Main · 95.05"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-13" class="framer-text">
+                  EAMCET rank · 4,748<br class="framer-text" />JEE Main · 95.05
+                </p>
+              </div>
+            </div>
+            <!-- END CARD Intermediate -->
+            <!-- START CARD School -->
+            <div
+              class="framer-1dqu49y"
+              data-border="true"
+              data-framer-name="School"
+              data-look="education-4"
+            >
+              <div class="framer-l9mwgf" data-framer-name="Class 10">
+                <div
+                  class="framer-1tms8fj"
+                  data-framer-name="Class 10"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="education-1"
+                >
+                  <p dir="auto" data-look="education-14" class="framer-text">Class 10</p>
+                </div>
+              </div>
+              <div
+                class="framer-tq7ur3"
+                data-framer-name="School"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <h3 dir="auto" data-look="education-7" class="framer-text">School</h3>
+              </div>
+              <div
+                class="framer-bagkrh"
+                data-framer-name="Secondary education"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-8" class="framer-text">TSWREIS, Shaikpet, Hyderabad</p>
+              </div>
+              <div
+                class="framer-124asdj"
+                data-framer-name="9.2 CGPA"
+                data-framer-component-type="RichTextContainer"
+                data-look="education-1"
+              >
+                <p dir="auto" data-look="education-15" class="framer-text">9.2 CGPA</p>
+              </div>
+            </div>
+            <!-- END CARD School -->
+          </div>
+        </div>
+
+        <!-- ===== 07 Achievements =====
+     Edit the statistics and profile link. Keep the LeetCode total in About in sync. -->
+        <div
+          class="framer-1iz0inq"
+          data-framer-name="Achievement Section"
+          id="achievements"
+        >
+          <div class="framer-1yiluan" data-framer-name="Beyond the classroom">
+            <div
+              class="framer-1u407gm"
+              data-framer-name="✦"
+              data-framer-component-type="RichTextContainer"
+              data-look="achievements-1"
+            >
+              <p dir="auto" data-look="achievements-2" class="framer-text">✦</p>
+            </div>
+            <div
+              class="framer-1nqdrnm"
+              data-framer-name="Beyond the classroom"
+              data-framer-component-type="RichTextContainer"
+              data-look="achievements-1"
+            >
+              <p dir="auto" data-look="achievements-3" class="framer-text">Beyond the classroom</p>
+            </div>
+          </div>
+          <div
+            class="framer-13psxpi"
+            data-framer-name="achievement heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="achievements-4"
+          >
+            <h2 dir="auto" data-look="achievements-5" class="framer-text">Achievements</h2>
+          </div>
+          <div class="framer-u6de4g" data-framer-name="Achievements">
+            <!-- START CARD 100+ -->
+            <div
+              class="framer-1tjvbea"
+              data-border="true"
+              data-framer-name="100+"
+              data-look="achievements-4"
+            >
+              <div class="framer-euo5cy" data-framer-name="LeetCode">
+                <div
+                  class="framer-1p1pggx"
+                  data-framer-name="LeetCode"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="achievements-1"
+                >
+                  <p dir="auto" data-look="achievements-6" class="framer-text">LeetCode</p>
+                </div>
+              </div>
+              <div
+                class="framer-5aqc8z"
+                data-framer-name="100+"
+                data-framer-component-type="RichTextContainer"
+                data-look="achievements-1"
+              >
+                <h3 dir="auto" data-look="achievements-7" class="framer-text">100+</h3>
+              </div>
+              <div
+                class="framer-1gn45l3"
+                data-framer-name="Coding problems solved"
+                data-framer-component-type="RichTextContainer"
+                data-look="achievements-1"
+              >
+                <p dir="auto" data-look="achievements-8" class="framer-text">Coding problems solved</p>
+              </div>
+              <div
+                class="framer-p2ky5r"
+                data-framer-name="View LeetCode profile ↗"
+                data-framer-component-type="RichTextContainer"
+                data-look="achievements-1"
+              >
+                <p dir="auto" data-look="achievements-9" class="framer-text">
+                  <!--$--><a
+                    class="framer-text"
+                    href="https://leetcode.com/u/sathwikboorla/"
+                    rel
+                    >View LeetCode profile ↗</a
+                  ><!--/$-->
+                </p>
+              </div>
+            </div>
+            <!-- END CARD 100+ -->
+            <!-- START CARD Hackathons -->
+            <div
+              class="framer-q7mbo9"
+              data-border="true"
+              data-framer-name="Hackathons"
+              data-look="achievements-4"
+            >
+              <div class="framer-n87qww" data-framer-name="Participation">
+                <div
+                  class="framer-1nomoi1"
+                  data-framer-name="Participation"
+                  data-framer-component-type="RichTextContainer"
+                  data-look="achievements-1"
+                >
+                  <p dir="auto" data-look="achievements-10" class="framer-text">Participation</p>
+                </div>
+              </div>
+              <div
+                class="framer-1c5f1i2"
+                data-framer-name="Hackathons"
+                data-framer-component-type="RichTextContainer"
+                data-look="achievements-1"
+              >
+                <h3 dir="auto" data-look="achievements-7" class="framer-text">Hackathons</h3>
+              </div>
+              <div
+                class="framer-1os4ama"
+                data-framer-name="Participated in hackathons"
+                data-framer-component-type="RichTextContainer"
+                data-look="achievements-1"
+              >
+                <p dir="auto" data-look="achievements-8" class="framer-text">Participated in hackathons</p>
+              </div>
+            </div>
+            <!-- END CARD Hackathons -->
+          </div>
+        </div>
+
+        <!-- ===== 08 Contact =====
+     Change the social links in href and the copyright text below. Leave the SVG icon references alone. -->
+        <div
+          class="framer-1ncbab3"
+          data-framer-name="Contact Section"
+          id="contact"
+        >
+          <div
+            class="framer-hcdoov"
+            data-framer-name="contact heading"
+            data-framer-component-type="RichTextContainer"
+            data-look="contact-1"
+          >
+            <h2 dir="auto" data-look="contact-2" class="framer-text">Let’s connect</h2>
+          </div>
+          <!-- Social profiles -->
+          <div class="framer-1vqsk7j" data-framer-name="Social profiles">
+            <!--$-->
+            <a
+              aria-label="Linkedin"
+              class="framer-k4x202 framer-lux5qc"
+              data-border="true"
+              data-framer-name="Linkedin"
+              href="https://www.linkedin.com/in/sathwik-boorla/"
+              target="_blank"
+              tabindex="0"
+              data-look="contact-1"
+            >
+              <svg
+                data-framer-name="Linkedin"
+                class="framer-qVh2c framer-239g3m"
+                role="presentation"
+                viewBox="0 0 24 24"
+              >
+                <use href="#4033599021" />
+              </svg>
+            </a>
+            <!--/$-->
+            <!--$-->
+            <a
+              aria-label="Github"
+              class="framer-c4eqr2 framer-lux5qc"
+              data-border="true"
+              data-framer-name="Github"
+              href="https://github.com/sathwikboorla2007/"
+              target="_blank"
+              tabindex="0"
+              data-look="contact-1"
+            >
+              <svg
+                data-framer-name="Github"
+                class="framer-d5drT framer-tfuj80"
+                role="presentation"
+                viewBox="0 0 24 24"
+              >
+                <use href="#2873462264" />
+              </svg>
+            </a>
+            <!--/$-->
+            <!--$-->
+            <a
+              aria-label="Instagram"
+              class="framer-1mbcdvu framer-lux5qc"
+              data-border="true"
+              data-framer-name="Instagram"
+              href="https://www.instagram.com/sathwiksathwik______007/"
+              target="_blank"
+              tabindex="0"
+              data-look="contact-1"
+            >
+              <svg
+                data-framer-name="Instagram"
+                class="framer-SHCqu framer-1wamjx7"
+                role="presentation"
+                viewBox="0 0 24 24"
+              >
+                <use href="#942143898" />
+              </svg>
+            </a>
+            <!--/$-->
+          </div>
+          <div
+            class="framer-1gslah7"
+            data-framer-name="© 2026 Sathwik Boorla"
+            data-framer-component-type="RichTextContainer"
+            data-look="contact-3"
+          >
+            <p dir="auto" data-look="contact-4" class="framer-text">© 2026 Sathwik Boorla</p>
+          </div>
+        </div>
+      </div>
+      <div id="overlay"></div>
+      <!--/$-->
+    </div>
+    <!-- Footer terminal. Edit the greeting in EDIT-ME.js. -->
+    <template id="terminal-template">
+      <section class="shell" aria-label="Portfolio terminal">
+        <div class="shell-bar">
+          <span class="shell-lights" aria-hidden="true"></span>
+          <span>~/portfolio</span>
+          <span class="shell-branch"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="3" cy="3" r="2"/><circle cx="11" cy="4" r="2"/><circle cx="3" cy="13" r="2"/><path d="M3 5v6m8-5c0 5-8 1-8 5"/></svg>main</span>
+        </div>
+        <div class="shell-body">
+          <div class="shell-line"><b>❯</b> <span>cat</span> contact.md</div>
+          <div class="shell-message"></div>
+          <div class="shell-result" role="status"></div>
+          <form class="shell-line">
+            <b aria-hidden="true">❯</b>
+            <input aria-label="Portfolio command" autocomplete="off" maxlength="40" spellcheck="false" autocapitalize="off" placeholder="Type help or pick a command">
+            <button type="submit" aria-label="Run command">↵</button>
+          </form>
+          <div class="shell-actions">
+            <button type="button">whoami</button>
+            <button type="button">stack</button>
+            <button type="button">projects</button>
+            <button type="button">help</button>
+          </div>
+        </div>
+      </section>
+      <a class="shell-top" href="#home">cd ~ <span>Back to top ↑</span></a>
+    </template>
+    <script src="./EDIT-ME.js"></script>
+    <script src="./portfolio-display.js"></script>
+    <!-- Framer setup. Leave this section and the generated scripts below intact.
+     Framer expects the starting styles on each element before it animates.
+     Read those values from styles.css once, before the page starts. -->
+    <script>
+      (() => {
+        const root = document.getElementById("main");
+        // Ignore indentation when Framer matches the exported HTML to its components.
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+        const spaces = [];
+        while (walker.nextNode()) {
+          const node = walker.currentNode;
+          if (!node.nodeValue.trim() && node.nodeValue.includes("\n"))
+            spaces.push(node);
+        }
+        spaces.forEach((node) => node.remove());
+
+        root.querySelectorAll("[data-look]").forEach((element) => {
+          const start = getComputedStyle(element);
+          if (Number(start.opacity) > 0.001) return;
+          // Transfer only temporary reveal values so Framer can clear them later.
+          const { opacity, transform, willChange, pointerEvents } = start;
+          element.removeAttribute("data-look");
+          Object.assign(element.style, {
+            opacity,
+            transform,
+            willChange,
+            pointerEvents,
+          });
+        });
+      })();
+    </script>
+    <script>
+      (() => {
+        function u() {
+          function n(t, e, i) {
+            let r = document.createElement("a");
+            ((r.href = t),
+              (r.target = i),
+              (r.rel = e),
+              document.body.appendChild(r),
+              r.click(),
+              r.remove());
+          }
+          function o(t) {
+            if (this.dataset.hydrated) {
+              this.removeEventListener("click", o);
+              return;
+            }
+            (t.preventDefault(), t.stopPropagation());
+            let e = this.getAttribute("href");
+            if (!e) return;
+            if (
+              /Mac|iPod|iPhone|iPad/u.test(navigator.userAgent)
+                ? t.metaKey
+                : t.ctrlKey
+            )
+              return n(e, "", "_blank");
+            let r = this.getAttribute("rel") ?? "",
+              c = this.getAttribute("target") ?? "";
+            n(e, r, c);
+          }
+          function a(t) {
+            if (this.dataset.hydrated) {
+              this.removeEventListener("auxclick", o);
+              return;
+            }
+            (t.preventDefault(), t.stopPropagation());
+            let e = this.getAttribute("href");
+            e && n(e, "", "_blank");
+          }
+          function s(t) {
+            if (this.dataset.hydrated) {
+              this.removeEventListener("keydown", s);
+              return;
+            }
+            if (t.key !== "Enter") return;
+            (t.preventDefault(), t.stopPropagation());
+            let e = this.getAttribute("href");
+            if (!e) return;
+            let i = this.getAttribute("rel") ?? "",
+              r = this.getAttribute("target") ?? "";
+            n(e, i, r);
+          }
+          document.querySelectorAll("[data-nested-link]").forEach((t) => {
+            t instanceof HTMLElement &&
+              (t.addEventListener("click", o),
+              t.addEventListener("auxclick", a),
+              t.addEventListener("keydown", s));
+          });
+        }
+        return u;
+      })()();
+    </script>
+    <script>
+      !(function () {
+        var w = "framer_variant";
+        function u(a, r) {
+          let e = r.indexOf("#"),
+            t = e === -1 ? r : r.substring(0, e),
+            o = e === -1 ? "" : r.substring(e),
+            n = t.indexOf("?"),
+            h = n === -1 ? t : t.substring(0, n),
+            d = n === -1 ? "" : t.substring(n),
+            s = new URLSearchParams(d),
+            m = new URLSearchParams(a);
+          for (let [i, l] of m) s.has(i) || (i !== w && s.append(i, l));
+          let c = s.toString();
+          return c === "" ? t + o : h + "?" + c + o;
+        }
+        var g =
+            'div#main a[href^="#"],div#main a[href^="/"],div#main a[href^="."]',
+          f = "div#main a[data-framer-preserve-params]",
+          S = document.currentScript?.hasAttribute(
+            "data-preserve-internal-params",
+          );
+        if (
+          window.location.search &&
+          !navigator.webdriver &&
+          !/bot|-google|google-|yandex|ia_archiver|crawl|spider/iu.test(
+            navigator.userAgent,
+          )
+        ) {
+          let a = document.querySelectorAll(S ? `${g},${f}` : f);
+          for (let r of a) {
+            let e = u(window.location.search, r.href);
+            r.setAttribute("href", e);
+          }
+        }
+      })();
+    </script>
+
+    <script>
+      var animator = (() => {
+        var Y = (e, t, r) => (r > t ? t : r < e ? e : r);
+        var H = () => {};
+        function Z(e) {
+          let t;
+          return () => (t === void 0 && (t = e()), t);
+        }
+        var q = (e) => e;
+        var D = (e) => e * 1e3,
+          P = (e) => e / 1e3;
+        var U = (e) => Array.isArray(e) && typeof e[0] == "number";
+        var F = (e, t, r = 10) => {
+          let n = "",
+            o = Math.max(Math.round(t / r), 2);
+          for (let i = 0; i < o; i++)
+            n += Math.round(e(i / (o - 1)) * 1e4) / 1e4 + ", ";
+          return `linear(${n.substring(0, n.length - 2)})`;
+        };
+        function N(e, t = 50, r = 2e4, n) {
+          let o = 0,
+            i = e.next(o);
+          for (n?.push(i.value); !i.done && o < r; )
+            ((o += t), (i = e.next(o)), n?.push(i.value));
+          return o >= r ? 1 / 0 : o;
+        }
+        function xe(e, t = 100, r) {
+          let { keyframes: n, velocity: o } = e,
+            i = n && n[n.length - 1] - n[0],
+            a = r({
+              ...e,
+              velocity: o && i ? (o * t) / i : o,
+              keyframes: [0, t],
+            }),
+            f = Math.min(N(a), 2e4);
+          return {
+            type: "keyframes",
+            ease: (s) => a.next(f * s).value / t,
+            duration: P(f),
+          };
+        }
+        var A = {
+            stiffness: 100,
+            damping: 10,
+            mass: 1,
+            duration: 800,
+            bounce: 0.3,
+            visualDuration: 0.3,
+            restSpeed: { granular: 0.01, default: 2 },
+            restDelta: { granular: 0.005, default: 0.5 },
+            minDuration: 0.01,
+            maxDuration: 10,
+            minDamping: 0.05,
+          },
+          ge = (e) =>
+            e < 0
+              ? 1 / Math.max(1 + e, A.minDamping)
+              : Math.max(1 - e, A.minDamping);
+        function ye(e, t) {
+          if (!(e > 1)) return 1;
+          let r = Math.sqrt(e * e - 1),
+            n = e - r,
+            o = e + r,
+            i = 2 * r * Math.exp(-t) * (1 + t);
+          return (
+            Ae(
+              (a) => o * Math.exp(-n * a) - n * Math.exp(-o * a) - i,
+              (a) => Math.exp(-o * a) - Math.exp(-n * a),
+              t,
+            ) / t
+          );
+        }
+        function ee(e, t) {
+          return e * Math.sqrt(1 - t * t);
+        }
+        var Be = 12;
+        function Ae(e, t, r) {
+          let n = r;
+          for (let o = 1; o < Be; o++) n = n - e(n) / t(n);
+          return n;
+        }
+        var Q = 0.001;
+        function Ke({ duration: e = A.duration, bounce: t = A.bounce }) {
+          let r, n;
+          H(
+            e <= D(A.maxDuration),
+            "Spring duration must be 10 seconds or less",
+            "spring-duration-limit",
+          );
+          let o = ge(t);
+          ((e = Y(A.minDuration, A.maxDuration, P(e))),
+            o < 1
+              ? ((r = (m) => {
+                  let p = m * o,
+                    c = p * e,
+                    x = ee(m, o),
+                    g = Math.exp(-c);
+                  return Q - (p / x) * g;
+                }),
+                (n = (m) => {
+                  let c = m * o * e,
+                    x = o * o * m * m * e,
+                    g = Math.exp(-c),
+                    y = ee(m * m, o);
+                  return ((-r(m) + Q > 0 ? -1 : 1) * -x * g) / y;
+                }))
+              : ((r = (m) => {
+                  let p = Math.exp(-m * e),
+                    c = m * e + 1;
+                  return -Q + p * c;
+                }),
+                (n = (m) => {
+                  let p = Math.exp(-m * e),
+                    c = -m * (e * e);
+                  return p * c;
+                })));
+          let i = 5 / e,
+            a = Ae(r, n, i),
+            f = a * ye(o, a * e),
+            s = f * f;
+          return {
+            stiffness: s,
+            damping: o * 2 * Math.sqrt(s),
+            duration: D(e),
+          };
+        }
+        var te = (e, t) => (t ? e >= 0 : e > 0) && e < 1 / 0;
+        function J(e, t) {
+          if (te(e, t)) return e;
+        }
+        function Ge(e) {
+          let t = J(e.stiffness),
+            r = J(e.damping, !0),
+            n = J(e.mass),
+            o = {
+              ...e,
+              stiffness: t ?? A.stiffness,
+              damping: r ?? A.damping,
+              mass: n ?? A.mass,
+              isResolvedFromDuration: !1,
+              isTimeDefined:
+                (t ?? r ?? n) === void 0 &&
+                (e.duration !== void 0 || e.bounce !== void 0),
+            };
+          if (o.isTimeDefined) {
+            if (e.visualDuration) {
+              let i = ge(e.bounce || 0),
+                a =
+                  ((2 * Math.PI) / (e.visualDuration * 1.2)) *
+                  ye(i, (2 * Math.PI) / 1.2);
+              ((o.stiffness = a * a),
+                (o.damping = 2 * i * Math.sqrt(o.stiffness)));
+            } else (Object.assign(o, Ke(o)), (o.isResolvedFromDuration = !0));
+            (!te(o.stiffness) || !te(o.damping, !0)) &&
+              ((o.stiffness = A.stiffness), (o.damping = A.damping));
+          }
+          return o;
+        }
+        function E(e = A.visualDuration, t = A.bounce) {
+          let r =
+              typeof e != "object"
+                ? { visualDuration: e, keyframes: [0, 1], bounce: t }
+                : e,
+            n = r.keyframes[0],
+            o = r.keyframes[r.keyframes.length - 1],
+            i = { done: !1, value: n },
+            {
+              stiffness: a,
+              damping: f,
+              mass: s,
+              duration: m,
+              isResolvedFromDuration: p,
+              isTimeDefined: c,
+            } = Ge({ ...r }),
+            x = (d) => (c ? 0 : -P(d)),
+            g = f / (2 * Math.sqrt(a * s)),
+            y = P(Math.sqrt(a / s)),
+            h = g * y,
+            u = {
+              target: o,
+              delta: o - n,
+              velocity: x(r.velocity || 0) || 0,
+              restSpeed: 0,
+              restDelta: 0,
+            },
+            K = () => {
+              let d = Math.abs(u.delta) < 5;
+              ((u.restSpeed =
+                r.restSpeed ||
+                (d ? A.restSpeed.granular : A.restSpeed.default)),
+                (u.restDelta =
+                  r.restDelta ||
+                  (d ? A.restDelta.granular : A.restDelta.default)));
+            };
+          K();
+          let O, v, b;
+          if (g < 1) {
+            let d = ee(y, g),
+              l = { A: 0, sinC: 0, cosC: 0, t: -1, env: 0, sin: 0, cos: 0 };
+            b = () => {
+              ((l.A = (u.velocity + h * u.delta) / d),
+                (l.sinC = h * l.A + u.delta * d),
+                (l.cosC = h * u.delta - l.A * d));
+            };
+            let V = (S) => {
+              S !== l.t &&
+                ((l.t = S),
+                (l.env = Math.exp(-h * S)),
+                (l.sin = Math.sin(d * S)),
+                (l.cos = Math.cos(d * S)));
+            };
+            ((O = (S) => (
+              V(S),
+              u.target - l.env * (l.A * l.sin + u.delta * l.cos)
+            )),
+              (v = (S) => (V(S), l.env * (l.sinC * l.sin + l.cosC * l.cos))));
+          } else if (g === 1) {
+            O = (l) =>
+              u.target -
+              Math.exp(-y * l) * (u.delta + (u.velocity + y * u.delta) * l);
+            let d = { C: 0 };
+            ((b = () => {
+              d.C = u.velocity + y * u.delta;
+            }),
+              (v = (l) => Math.exp(-y * l) * (y * d.C * l - u.velocity)));
+          } else {
+            let d = y * Math.sqrt(g * g - 1),
+              l = h - d,
+              V = h + d,
+              S = c ? 1 / 0 : 300 / d,
+              z = (T, X) => Math.exp(X > S ? -T * S - h * (X - S) : -T * X),
+              C = { S: 0, F: 0 };
+            ((b = () => {
+              let T = (u.velocity + h * u.delta) / d;
+              ((C.S = (u.delta + T) / 2), (C.F = (u.delta - T) / 2));
+            }),
+              (O = (T) => u.target - C.S * z(l, T) - C.F * z(V, T)),
+              (v = (T) => l * C.S * z(l, T) + V * C.F * z(V, T)));
+          }
+          b();
+          let de = (p && m) || null,
+            R = {
+              calculatedDuration: de,
+              retarget: (d, l) => {
+                ((u.target = d[d.length - 1]),
+                  (u.delta = u.target - d[0]),
+                  (u.velocity = x(l)),
+                  (r.restSpeed && r.restDelta) || K(),
+                  (R.calculatedDuration = de),
+                  (i.done = !1),
+                  b());
+              },
+              velocity: (d) => D(v(d)),
+              next: (d) => {
+                let l = O(d);
+                if (p) i.done = d >= m;
+                else {
+                  let V = D(v(d));
+                  i.done =
+                    Math.abs(V) <= u.restSpeed &&
+                    Math.abs(u.target - l) <= u.restDelta;
+                }
+                return ((i.value = i.done ? u.target : l), i);
+              },
+              toString: () => {
+                let d = Math.min(N(R), 2e4),
+                  l = F((V) => R.next(d * V).value, d, 30);
+                return d + "ms " + l;
+              },
+              toTransition: () => {},
+            };
+          return R;
+        }
+        E.applyToOptions = (e) => {
+          let t = xe(e, 100, E);
+          return (
+            (e.ease = t.ease),
+            (e.duration = D(t.duration)),
+            (e.type = "keyframes"),
+            e
+          );
+        };
+        var he = [
+            "transformPerspective",
+            "x",
+            "y",
+            "z",
+            "translateX",
+            "translateY",
+            "translateZ",
+            "scale",
+            "scaleX",
+            "scaleY",
+            "rotate",
+            "rotateX",
+            "rotateY",
+            "rotateZ",
+            "skew",
+            "skewX",
+            "skewY",
+          ],
+          re = new Set([...he, "pathRotation"]);
+        var Se = {};
+        function Te(e, t) {
+          let r = Z(e);
+          return () => Se[t] ?? r();
+        }
+        var Ve = Te(() => {
+          try {
+            document
+              .createElement("div")
+              .animate({ opacity: 0 }, { easing: "linear(0, 1)" });
+          } catch {
+            return !1;
+          }
+          return !0;
+        }, "linearEasing");
+        var w = ([e, t, r, n]) => `cubic-bezier(${e}, ${t}, ${r}, ${n})`;
+        var oe = {
+          linear: "linear",
+          ease: "ease",
+          easeIn: "ease-in",
+          easeOut: "ease-out",
+          easeInOut: "ease-in-out",
+          circIn: w([0, 0.65, 0.55, 1]),
+          circOut: w([0.55, 0, 1, 0.45]),
+          backIn: w([0.31, 0.01, 0.66, -0.59]),
+          backOut: w([0.33, 1.53, 0.69, 0.99]),
+        };
+        function ne(e, t) {
+          if (e)
+            return typeof e == "function"
+              ? Ve()
+                ? F(e, t)
+                : "ease-out"
+              : U(e)
+                ? w(e)
+                : Array.isArray(e)
+                  ? e.map((r) => ne(r, t) || oe.easeOut)
+                  : oe[e];
+        }
+        function $(
+          e,
+          t,
+          r,
+          {
+            delay: n = 0,
+            duration: o = 300,
+            repeat: i = 0,
+            repeatType: a = "loop",
+            ease: f = "easeOut",
+            times: s,
+          } = {},
+          m = void 0,
+        ) {
+          let p = { [t]: r };
+          s && (p.offset = s);
+          let c = ne(f, o);
+          Array.isArray(c) && (p.easing = c);
+          let x = {
+            delay: n,
+            duration: o,
+            easing: Array.isArray(c) ? "linear" : c,
+            fill: "both",
+            iterations: i + 1,
+            direction: a === "reverse" ? "alternate" : "normal",
+          };
+          return (m && (x.pseudoElement = m), e.animate(p, x));
+        }
+        function Me(e) {
+          return e.replace(/([A-Z])/g, (t) => `-${t.toLowerCase()}`);
+        }
+        var j = "framerAppearId",
+          ie = "data-" + Me(j);
+        function ae(e) {
+          return e.props[ie];
+        }
+        var M = new Map(),
+          k = new Map();
+        var I = (e, t) => {
+          let r = re.has(t) ? "transform" : t;
+          return `${e}: ${r}`;
+        };
+        function se(e, t, r) {
+          let n = I(e, t),
+            o = M.get(n);
+          if (!o) return null;
+          let { animation: i, startTime: a } = o;
+          function f() {
+            window.MotionCancelOptimisedAnimation?.(e, t, r);
+          }
+          return (
+            (i.onfinish = f),
+            a === null || window.MotionHandoffIsComplete?.(e) ? (f(), null) : a
+          );
+        }
+        var W,
+          B,
+          pe = new Set();
+        function Le() {
+          (pe.forEach((e) => {
+            (e.animation.play(), (e.animation.startTime = e.startTime));
+          }),
+            pe.clear());
+        }
+        function me(e, t, r, n, o) {
+          if (window.MotionIsMounted) return;
+          let i = e.dataset[j];
+          if (!i) return;
+          window.MotionHandoffAnimation = se;
+          let a = I(i, t);
+          B ||
+            ((B = $(e, t, [r[0], r[0]], { duration: 1e4, ease: "linear" })),
+            M.set(a, { animation: B, startTime: null }),
+            (window.MotionHandoffAnimation = se),
+            (window.MotionHasOptimisedAnimation = (s, m) => {
+              if (!s) return !1;
+              if (!m) return k.has(s);
+              let p = I(s, m);
+              return !!M.get(p);
+            }),
+            (window.MotionHandoffMarkAsComplete = (s) => {
+              k.has(s) && k.set(s, !0);
+            }),
+            (window.MotionHandoffIsComplete = (s) => k.get(s) === !0),
+            (window.MotionCancelOptimisedAnimation = (s, m, p, c) => {
+              let x = I(s, m),
+                g = M.get(x);
+              g &&
+                (p && c === void 0
+                  ? p.postRender(() => {
+                      p.postRender(() => {
+                        g.animation.cancel();
+                      });
+                    })
+                  : g.animation.cancel(),
+                p && c
+                  ? (pe.add(g), p.render(Le))
+                  : (M.delete(x),
+                    M.size ||
+                      (window.MotionCancelOptimisedAnimation = void 0)));
+            }),
+            (window.MotionCheckAppearSync = (s, m, p) => {
+              let c = ae(s);
+              if (!c) return;
+              let x = window.MotionHasOptimisedAnimation?.(c, m),
+                g = s.props.values?.[m];
+              if (!x || !g) return;
+              let y = p.on("change", (h) => {
+                g.get() !== h &&
+                  (window.MotionCancelOptimisedAnimation?.(c, m), y());
+              });
+              return y;
+            }));
+          let f = () => {
+            B.cancel();
+            let s = $(e, t, r, n);
+            (W === void 0 && (W = performance.now()),
+              (s.startTime = W),
+              M.set(a, { animation: s, startTime: W }),
+              o && o(s));
+          };
+          (k.set(i, !1), B.ready ? B.ready.then(f).catch(q) : f());
+        }
+        var fe = [
+            "transformPerspective",
+            "x",
+            "y",
+            "z",
+            "translateX",
+            "translateY",
+            "translateZ",
+            "scale",
+            "scaleX",
+            "scaleY",
+            "rotate",
+            "rotateX",
+            "rotateY",
+            "rotateZ",
+            "skew",
+            "skewX",
+            "skewY",
+          ],
+          Re = {
+            x: "translateX",
+            y: "translateY",
+            z: "translateZ",
+            transformPerspective: "perspective",
+          },
+          ze = {
+            translateX: "px",
+            translateY: "px",
+            translateZ: "px",
+            x: "px",
+            y: "px",
+            z: "px",
+            perspective: "px",
+            transformPerspective: "px",
+            rotate: "deg",
+            rotateX: "deg",
+            rotateY: "deg",
+          };
+        function ve(e, t) {
+          let r = ze[e];
+          return !r || (typeof t == "string" && t.endsWith(r)) ? t : `${t}${r}`;
+        }
+        function ce(e) {
+          return fe.includes(e);
+        }
+        var Fe = (e, t) => fe.indexOf(e) - fe.indexOf(t);
+        function be({ transform: e, transformKeys: t }, r) {
+          let n = {},
+            o = !0,
+            i = "";
+          t.sort(Fe);
+          for (let a of t) {
+            let f = e[a],
+              s = !0;
+            (typeof f == "number"
+              ? (s = f === (a.startsWith("scale") ? 1 : 0))
+              : (s = parseFloat(f) === 0),
+              s || ((o = !1), (i += `${Re[a] || a}(${e[a]}) `)),
+              r && (n[a] = e[a]));
+          }
+          return ((i = i.trim()), r ? (i = r(n, i)) : o && (i = "none"), i);
+        }
+        function le(e, t) {
+          let r = new Set(Object.keys(e));
+          for (let n in t) r.add(n);
+          return Array.from(r);
+        }
+        function ue(e, t) {
+          let r = t - e.length;
+          if (r <= 0) return e;
+          let n = new Array(r).fill(e[e.length - 1]);
+          return e.concat(n);
+        }
+        function G(e) {
+          return e * 1e3;
+        }
+        var Ee = { duration: 0.001 },
+          L = {
+            opacity: 1,
+            scale: 1,
+            translateX: 0,
+            translateY: 0,
+            translateZ: 0,
+            x: 0,
+            y: 0,
+            z: 0,
+            rotate: 0,
+            rotateX: 0,
+            rotateY: 0,
+          };
+        function we(e, t, r, n, o) {
+          return (
+            r.delay && (r.delay = G(r.delay)),
+            r.type === "spring" ? $e(e, t, r, n, o) : We(e, t, r, n, o)
+          );
+        }
+        function Ne(e, t, r) {
+          let n = {},
+            o = 0,
+            i = 0;
+          for (let a of le(e, t)) {
+            let f = e[a] ?? L[a],
+              s = t[a] ?? L[a];
+            if (
+              f === void 0 ||
+              s === void 0 ||
+              (a !== "transformPerspective" && f === s && f === L[a])
+            )
+              continue;
+            a === "transformPerspective" && (n[a] = [f, s]);
+            let m = qe(f, s, r),
+              { duration: p, keyframes: c } = m;
+            p === void 0 ||
+              c === void 0 ||
+              (p > o && ((o = p), (i = c.length)), (n[a] = c));
+          }
+          return {
+            keyframeValuesByProps: n,
+            longestDuration: o,
+            longestLength: i,
+          };
+        }
+        function $e(e, t, r, n, o) {
+          let i = {},
+            {
+              keyframeValuesByProps: a,
+              longestDuration: f,
+              longestLength: s,
+            } = Ne(e, t, r);
+          if (!s) return i;
+          let m = { ease: "linear", duration: f, delay: r.delay },
+            p = o ? Ee : m,
+            c = {};
+          for (let [g, y] of Object.entries(a))
+            ce(g)
+              ? (c[g] = ue(y, s))
+              : (i[g] = {
+                  keyframes: ue(y, s),
+                  options: g === "opacity" ? m : p,
+                });
+          let x = Ce(c, n);
+          return (x && (i.transform = { keyframes: x, options: p }), i);
+        }
+        function je(e) {
+          let { type: t, duration: r, ...n } = e;
+          return { duration: G(r), ...n };
+        }
+        function We(e, t, r, n, o) {
+          let i = je(r);
+          if (!i) return;
+          let a = {},
+            f = o ? Ee : i,
+            s = {};
+          for (let p of le(e, t)) {
+            let c = e[p] ?? L[p],
+              x = t[p] ?? L[p];
+            c === void 0 ||
+              x === void 0 ||
+              (p !== "transformPerspective" && c === x) ||
+              (ce(p)
+                ? (s[p] = [c, x])
+                : (a[p] = {
+                    keyframes: [c, x],
+                    options: p === "opacity" ? i : f,
+                  }));
+          }
+          let m = Ce(s, n);
+          return (m && (a.transform = { keyframes: m, options: f }), a);
+        }
+        var Xe = ["duration", "bounce"],
+          Ye = ["stiffness", "damping", "mass"];
+        function Oe(e) {
+          return Ye.some((t) => t in e) ? !1 : Xe.some((t) => t in e);
+        }
+        function He(e, t, r) {
+          return Oe(r)
+            ? `${e}-${t}-${r.duration}-${r.bounce}`
+            : `${e}-${t}-${r.damping}-${r.stiffness}-${r.mass}`;
+        }
+        function Ze(e) {
+          return Oe(e) ? { ...e, duration: G(e.duration) } : e;
+        }
+        var De = new Map(),
+          Pe = 10;
+        function qe(e, t, r) {
+          let n = He(e, t, r),
+            o = De.get(n);
+          if (o) return o;
+          let i = [e, t],
+            a = E({ ...Ze(r), keyframes: i }),
+            f = { done: !1, value: i[0] },
+            s = [],
+            m = 0;
+          for (; !f.done && m < G(10); )
+            ((f = a.next(m)), s.push(f.value), (m += Pe));
+          i = s;
+          let p = m - Pe,
+            x = { keyframes: i, duration: p, ease: "linear" };
+          return (De.set(n, x), x);
+        }
+        function Ce(e, t) {
+          let r = [],
+            n = Object.values(e)[0]?.length;
+          if (!n) return;
+          let o = Object.keys(e);
+          for (let i = 0; i < n; i++) {
+            let a = {};
+            for (let [s, m] of Object.entries(e)) {
+              let p = m[i];
+              p !== void 0 && (a[s] = ve(s, p));
+            }
+            let f = be({ transform: a, transformKeys: o }, t);
+            r.push(f);
+          }
+          return r;
+        }
+        function Ue(e, t) {
+          if (!t)
+            for (let r in e) {
+              let n = e[r];
+              return n?.legacy === !0 ? n : void 0;
+            }
+        }
+        function ke(e, t, r, n, o, i) {
+          for (let [a, f] of Object.entries(e)) {
+            let s = i ? f[i] : void 0;
+            if (s === null || (!s && f.default === null)) continue;
+            let m = s ?? f.default ?? Ue(f, i);
+            if (!m) continue;
+            let { initial: p, animate: c, transformTemplate: x } = m;
+            if (!p || !c) continue;
+            let { transition: g, ...y } = c,
+              h = we(p, y, g, _e(x, n), o);
+            if (!h) continue;
+            let u = {},
+              K = {};
+            for (let [v, b] of Object.entries(h))
+              ((u[v] = b.keyframes), (K[v] = b.options));
+            let O = i ? `:not(.hidden-${i}) ` : "";
+            t(`${O}[${r}="${a}"]`, u, K);
+          }
+        }
+        function _e(e, t) {
+          if (!(!e || !t)) return (r, n) => e.replace(t, n);
+        }
+        function Ie(e) {
+          return e
+            ? e.find((r) =>
+                r.mediaQuery
+                  ? window.matchMedia(r.mediaQuery).matches === !0
+                  : !1,
+              )?.hash
+            : void 0;
+        }
+        var br = {
+          animateAppearEffects: ke,
+          getActiveVariantHash: Ie,
+          spring: E,
+          startOptimizedAppearAnimation: me,
+        };
+        return br;
+      })();
+    </script>
+    <script type="framer/appear" id="__framer__appearAnimationsContent">
+      {"1497aik":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}},"lfl6qi":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.07,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}},"11i3ehk":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.15,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}},"8347fc":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.15,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}},"t2in1e":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.15,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}},"1jglxef":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.22,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}},"1wndxlh":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.3,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}},"zy9v0r":{"default":{"initial":{"opacity":0.001,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":0,"y":14},"animate":{"opacity":1,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"transition":{"delay":0.38,"duration":0.52,"ease":[0.22,1,0.36,1],"type":"tween"},"x":0,"y":0}}}}
+    </script>
+    <script type="framer/appear" id="__framer__breakpoints">
+      [{"hash":"72rtr7","mediaQuery":"(min-width: 1200px)"},{"hash":"8347fc","mediaQuery":"(min-width: 810px) and (max-width: 1199.98px)"},{"hash":"t2in1e","mediaQuery":"(max-width: 809.98px)"}]
+    </script>
+    <script data-framer-appear-animation="reduce">
+      (() => {
+        function c(i, o, s) {
+          if (
+            window.__framer_disable_appear_effects_optimization__ ||
+            typeof animator > "u"
+          )
+            return;
+          let e = { detail: { bg: document.hidden } };
+          requestAnimationFrame(() => {
+            let a = "framer-appear-start";
+            (performance.mark(a, e),
+              animator.animateAppearEffects(
+                JSON.parse(window.__framer__appearAnimationsContent.text),
+                (m, p, d) => {
+                  let t = document.querySelector(m);
+                  if (t)
+                    for (let [r, f] of Object.entries(p))
+                      animator.startOptimizedAppearAnimation(t, r, f, d[r]);
+                },
+                i,
+                o,
+                s &&
+                  window.matchMedia("(prefers-reduced-motion:reduce)")
+                    .matches === !0,
+                animator.getActiveVariantHash(
+                  JSON.parse(window.__framer__breakpoints.text),
+                ),
+              ));
+            let n = "framer-appear-end";
+            (performance.mark(n, e),
+              performance.measure("framer-appear", {
+                start: a,
+                end: n,
+                detail: e.detail,
+              }));
+          });
+        }
+        return c;
+      })()("data-framer-appear-id", "__Appear_Animation_Transform__", true);
+    </script>
+    <script>
+      typeof document < "u" &&
+        (window.process = {
+          ...window.process,
+          env: { ...window.process?.env, NODE_ENV: "production" },
+        });
+    </script>
+    <link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/rolldown-runtime.Bi-D_2cA.mjs"
+    /><link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/react.Dxe_2v0O.mjs"
+    /><link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/framer.Dw4RgN0S.mjs"
+    /><link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/motion._nljrpS-.mjs"
+    /><link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/o0KHq-m4MTYg2D9XedZCP_i4Jyhs4V9lPStu7iUz4Ck.EkvL86Z_.mjs"
+    /><link
+      rel="modulepreload"
+      fetchpriority="low"
+      href="./sites/2OO1nb0DbBbWFHyAlHY0hz/shared-lib.x8JW9PH3.mjs"
+    />
+    <script
+      type="module"
+      async
+      data-framer-bundle="main"
+      fetchpriority="low"
+      src="./sites/2OO1nb0DbBbWFHyAlHY0hz/script_main.ZxI6b5j5.mjs"
+    ></script>
+    <div id="svg-templates" data-look="framer-9" aria-hidden="true">
+      <svg
+        id="4033599021"
+        display="block"
+        role="presentation"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M 0.75 18 C 0.336 18 0 17.664 0 17.25 L 0 0.75 C 0 0.336 0.336 0 0.75 0 L 17.25 0 C 17.664 0 18 0.336 18 0.75 L 18 17.25 C 18 17.664 17.664 18 17.25 18 Z"
+          fill-opacity="var(--1m6trwb, 0)"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="18px"
+          id="ubm8tT7Gs"
+          transform="translate(3 3)"
+          width="18px"
+        />
+        <path
+          d="M 0.75 18 C 0.336 18 0 17.664 0 17.25 L 0 0.75 C 0 0.336 0.336 0 0.75 0 L 17.25 0 C 17.664 0 18 0.336 18 0.75 L 18 17.25 C 18 17.664 17.664 18 17.25 18 Z"
+          fill="transparent"
+          height="18px"
+          id="uLIbokj1X"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(3 3)"
+          width="18px"
+        />
+        <path
+          d="M 0 0 L 0 6"
+          fill="transparent"
+          height="6px"
+          id="wcL4Xtw6S"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(11.25 10.5)"
+          width="1px"
+        />
+        <path
+          d="M 0 0 L 0 6"
+          fill="transparent"
+          height="6px"
+          id="haFqKG9T6"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(8.25 10.5)"
+          width="1px"
+        />
+        <path
+          d="M 0 2.625 C 0 1.175 1.175 0 2.625 0 C 4.075 0 5.25 1.175 5.25 2.625 L 5.25 6"
+          fill="transparent"
+          height="6px"
+          id="ldXP7NTX2"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(11.25 10.5)"
+          width="5.25px"
+        />
+        <path
+          d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="2.25px"
+          id="M86o3vn0T"
+          transform="translate(7.125 6.75)"
+          width="2.25px"
+        />
+      </svg>
+      <svg
+        id="2873462264"
+        display="block"
+        role="presentation"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M 0 6.75 L 0 3 C 0 1.343 1.343 0 3 0 L 3 0 C 4.657 0 6 1.343 6 3 L 6 6.75 Z"
+          fill-opacity="var(--1m6trwb, 0)"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="6.75px"
+          id="y6ODVUHOT"
+          transform="translate(9.75 15)"
+          width="6px"
+        />
+        <path
+          d="M 5.234 2.25 C 4.338 0.848 2.789 0 1.125 0 C 0.387 1.275 0.267 2.816 0.798 4.191 C 0.285 4.946 0.007 5.837 0 6.75 L 0 7.5 C 0 9.985 2.015 12 4.5 12 L 9 12 C 11.485 12 13.5 9.985 13.5 7.5 L 13.5 6.75 C 13.493 5.837 13.215 4.946 12.702 4.191 C 13.233 2.816 13.113 1.275 12.375 0 C 10.711 0 9.162 0.848 8.266 2.25 Z"
+          fill-opacity="var(--1m6trwb, 0)"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="12.000000134557656px"
+          id="jEvqf77oh"
+          transform="translate(6 3)"
+          width="13.5px"
+        />
+        <path
+          d="M 5.234 2.25 C 4.338 0.848 2.789 0 1.125 0 C 0.387 1.275 0.267 2.816 0.798 4.191 C 0.285 4.946 0.007 5.837 0 6.75 L 0 7.5 C 0 9.985 2.015 12 4.5 12 L 9 12 C 11.485 12 13.5 9.985 13.5 7.5 L 13.5 6.75 C 13.493 5.837 13.215 4.946 12.702 4.191 C 13.233 2.816 13.113 1.275 12.375 0 C 10.711 0 9.162 0.848 8.266 2.25 Z"
+          fill="transparent"
+          height="12.000000134557656px"
+          id="tRijDoqp2"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(6 3)"
+          width="13.5px"
+        />
+        <path
+          d="M 0 6.75 L 0 3 C 0 1.343 1.343 0 3 0 L 3 0 C 4.657 0 6 1.343 6 3 L 6 6.75"
+          fill="transparent"
+          height="6.75px"
+          id="ThwMvxByn"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(9.75 15)"
+          width="6px"
+        />
+        <path
+          d="M 9 6 L 6 6 C 4.343 6 3 4.657 3 3 C 3 1.343 1.657 0 0 0"
+          fill="transparent"
+          height="6px"
+          id="YWB51DZZd"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(0.75 13.5)"
+          width="9px"
+        />
+      </svg>
+      <svg
+        id="942143898"
+        display="block"
+        role="presentation"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M 13.5 0 L 4.5 0 C 2.015 0 0 2.015 0 4.5 L 0 13.5 C 0 15.985 2.015 18 4.5 18 L 13.5 18 C 15.985 18 18 15.985 18 13.5 L 18 4.5 C 18 2.015 15.985 0 13.5 0 Z M 9 12.75 C 6.929 12.75 5.25 11.071 5.25 9 C 5.25 6.929 6.929 5.25 9 5.25 C 11.071 5.25 12.75 6.929 12.75 9 C 12.75 11.071 11.071 12.75 9 12.75 Z"
+          fill-opacity="var(--1m6trwb, 0)"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="18px"
+          id="SuXKGhab5"
+          transform="translate(3 3)"
+          width="18px"
+        />
+        <path
+          d="M 4.5 18 C 2.015 18 0 15.985 0 13.5 L 0 4.5 C 0 2.015 2.015 0 4.5 0 L 13.5 0 C 15.985 0 18 2.015 18 4.5 L 18 13.5 C 18 15.985 15.985 18 13.5 18 Z"
+          fill="transparent"
+          height="18px"
+          id="vvJ8FLDVj"
+          stroke-dasharray=""
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(3 3)"
+          width="18px"
+        />
+        <path
+          d="M 0 3.75 C 0 1.679 1.679 0 3.75 0 C 5.821 0 7.5 1.679 7.5 3.75 C 7.5 5.821 5.821 7.5 3.75 7.5 C 1.679 7.5 0 5.821 0 3.75 Z"
+          fill="transparent"
+          height="7.5px"
+          id="Q3v7fjWhv"
+          stroke-dasharray=""
+          stroke-linecap="butt"
+          stroke-linejoin="miter"
+          stroke-miterlimit="10"
+          stroke-width="var(--pgex8v, 1.5)"
+          stroke="var(--21h8s6, rgb(0, 0, 0))"
+          transform="translate(8.25 8.25)"
+          width="7.5px"
+        />
+        <path
+          d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+          fill="var(--21h8s6, rgb(0, 0, 0))"
+          height="2.25px"
+          id="VxeO4Hprj"
+          transform="translate(15.75 6)"
+          width="2.25px"
+        />
+      </svg>
+    </div>
+    <!-- Start of bodyEnd -->
+
+    <!-- End of bodyEnd -->
+  </body>
+</html>
