@@ -87,7 +87,7 @@ window.portfolio = {
       github: "https://github.com/sathwikboorla2007/notes-app",
       demo: "https://notes-app-8xpw.vercel.app/",
       image: "",
-      illustration: "game",
+      illustration: "",
     }
 
     // PASTE A NEW PROJECT HERE
